@@ -31,9 +31,9 @@ Get-Command Get-Service -Syntax
 
 **Output interpretation:** Identify the command and its supported parameter sets.
 
-**Screenshot to capture:** `02-01-Command-Discovery.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Discover a command](../Images/01-PowerShell-Environment/02-01-Command-Discovery.png) -->
+
+![Discover a command](../Images/01-PowerShell-Environment/02-01-Command-Discovery.png)
 
 ### 4.2 Inspect help and aliases
 
@@ -45,9 +45,7 @@ Get-Alias gsv
 
 **Output interpretation:** Help may be incomplete locally; use Get-Help Get-Service -Online if necessary. The alias resolves to Get-Service.
 
-**Screenshot to capture:** `02-02-Help-and-Alias.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inspect help and aliases](../Images/01-PowerShell-Environment/02-02-Help-and-Alias.png) -->
+![Inspect help and aliases](../Images/01-PowerShell-Environment/02-02-Help-and-Alias.png)
 
 ## 5. Command Anatomy
 
