@@ -33,9 +33,9 @@ Get-Service -Name Spooler | Get-Member
 
 **Output interpretation:** Identify the object type and properties such as Name and Status.
 
-**Screenshot to capture:** `05-01-Service-Object.png` — show the command and relevant output.
+![Inspect a service object](../Images/01-PowerShell-Environment/05-01-Service-Object.png)
 
-<!-- Add after capture: ![Inspect a service object](../Images/01-PowerShell-Environment/05-01-Service-Object.png) -->
+![Inspect a service object](../Images/01-PowerShell-Environment/05-02-Service-Object.png)
 
 ### 4.2 Build a pipeline incrementally
 
@@ -49,9 +49,9 @@ Get-Service | Where-Object {$_.Status -eq 'Running'} |
 
 **Output interpretation:** Only running services remain; rows are sorted by display name and show three properties.
 
-**Screenshot to capture:** `05-02-Service-Pipeline.png` — show the command and relevant output.
+![Build a pipeline incrementally](../Images/01-PowerShell-Environment/05-03-Service-Pipeline.png)
 
-<!-- Add after capture: ![Build a pipeline incrementally](../Images/01-PowerShell-Environment/05-02-Service-Pipeline.png) -->
+![Build a pipeline incrementally](../Images/01-PowerShell-Environment/05-04-Service-Pipeline.png)
 
 ### 4.3 Reuse objects for different outputs
 
@@ -65,9 +65,10 @@ $services | Export-Csv -Path C:\PSLab\Services.csv -NoTypeInformation
 
 **Output interpretation:** Compare display, count and structured CSV output. Open the CSV to verify the columns.
 
-**Screenshot to capture:** `05-03-Service-Output.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Reuse objects for different outputs](../Images/01-PowerShell-Environment/05-03-Service-Output.png) -->
+![Reuse objects for different outputs](../Images/01-PowerShell-Environment/05-05-Service-Output.png)
+
+![Reuse objects for different outputs](../Images/01-PowerShell-Environment/05-06-Service-Output.png)
 
 ## 5. Command Anatomy
 
