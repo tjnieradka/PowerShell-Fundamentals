@@ -59,9 +59,11 @@ winget search --id Microsoft.PowerShell
 
 **Output interpretation:** No result from Get-Command means pwsh is not discoverable in this session. If WinGet is unavailable, use the official MSI. Open PowerShell 7 and rerun \$PSVersionTable; expect Core edition.
 
-**Screenshot to capture:** `01-03-PowerShell7-Version.png` — show the command and relevant output.
+ ![Check and optionally install PowerShell 7 on VANCL01-W11](../Images/01-PowerShell-Environment/01-03-PowerShell7-Version.png) 
 
-<!-- Add after capture: ![Check and optionally install PowerShell 7 on VANCL01-W11](../Images/01-PowerShell-Environment/01-03-PowerShell7-Version.png) -->
+ ![Start PowerShell 7 on VANCL01-W11](../Images/01-PowerShell-Environment/01-04-PowerShell7-Version.png) 
+
+ 
 
 ### 4.3 Create a lab workspace
 
@@ -75,7 +77,7 @@ Get-Location
 
 **Screenshot to capture:** `01-04-Lab-Workspace.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Create a lab workspace](../Images/01-PowerShell-Environment/01-04-Lab-Workspace.png) -->
+![Create a lab workspace](../Images/01-PowerShell-Environment/01-05-Lab-Workspace.png)
 
 ## 5. Command Anatomy
 
@@ -87,7 +89,7 @@ Use 5.1 as the initial baseline; test 7 separately. Do not install software on t
 
 ## 7. Key Takeaways
 
-Identify the engine, edition and computer before troubleshooting. Use C:for generated files.
+Identify the engine, edition and computer before troubleshooting. Use C: for generated files.
 
 ## 8. References
 
