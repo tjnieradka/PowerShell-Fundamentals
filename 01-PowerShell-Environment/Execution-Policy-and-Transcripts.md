@@ -30,9 +30,7 @@ Get-ExecutionPolicy
 
 **Output interpretation:** Compare effective policy with configured scopes. Undefined means no policy is configured at that scope.
 
-**Screenshot to capture:** `04-01-Execution-Policy.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inspect execution policy](../Images/01-PowerShell-Environment/04-01-Execution-Policy.png) -->
+![Inspect execution policy](../Images/01-PowerShell-Environment/04-01-Execution-Policy.png)
 
 ### 4.2 Record a short session
 
@@ -47,9 +45,8 @@ Get-Content .\Lab-Transcript.txt -Tail 15
 
 **Output interpretation:** Inspect the recorded command output and transcript end marker. Use a new filename if retaining an earlier session.
 
-**Screenshot to capture:** `04-02-Transcript.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Record a short session](../Images/01-PowerShell-Environment/04-02-Transcript.png) -->
+![Record a short session](../Images/01-PowerShell-Environment/04-02-Transcript.png)
 
 ## 5. Command Anatomy
 
