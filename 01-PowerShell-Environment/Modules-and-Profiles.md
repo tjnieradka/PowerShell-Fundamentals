@@ -17,7 +17,7 @@ Modules provide related commands. Installed modules are not necessarily loaded. 
 | `Get-Module`                 | List loaded modules                      |
 | `Get-Module -ListAvailable`  | List discoverable modules                |
 | `Import-Module`              | Load a module                            |
-| `$PROFILE | Select-Object *` | Inspect profile paths                    |
+| `$PROFILE \| Select-Object *` | Inspect profile paths                    |
 | `Test-Path $PROFILE`         | Check whether the current profile exists |
 
 ## 4. Hands-on Exercises
@@ -33,9 +33,9 @@ Get-Command -Module Microsoft.PowerShell.Management | Select-Object -First 10
 
 **Output interpretation:** Compare loaded and available modules. Importing makes the module commands available.
 
-**Screenshot to capture:** `03-01-Modules.png` — show the command and relevant output.
+![Inspect and load a built-in module](../Images/01-PowerShell-Environment/03-01-Modules.png)
 
-<!-- Add after capture: ![Inspect and load a built-in module](../Images/01-PowerShell-Environment/03-01-Modules.png) -->
+![Inspect and load a built-in module](../Images/01-PowerShell-Environment/03-02-Modules.png)
 
 ### 4.2 Inspect profile locations
 
@@ -46,9 +46,7 @@ Test-Path $PROFILE
 
 **Output interpretation:** False is normal if a profile has not been created. No profile changes are required.
 
-**Screenshot to capture:** `03-02-Profiles.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inspect profile locations](../Images/01-PowerShell-Environment/03-02-Profiles.png) -->
+![Inspect profile locations](../Images/01-PowerShell-Environment/03-03-Profiles.png)
 
 ## 5. Command Anatomy
 
