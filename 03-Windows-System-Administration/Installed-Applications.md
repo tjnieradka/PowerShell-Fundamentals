@@ -39,9 +39,7 @@ $apps | Select-Object -First 15 | Format-Table -AutoSize
 
 **Output interpretation:** DisplayName identifies registered software; versions and publishers may be missing. HKCU refers to the account running PowerShell, not necessarily the affected user.
 
-**Screenshot to capture:** `06-01-Application-Inventory.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inventory registered desktop applications](../Images/03-Windows-System-Administration/06-01-Application-Inventory.png) -->
+![Inventory registered desktop applications](../Images/03-Windows-System-Administration/06-01-Application-Inventory.png)
 
 ### 4.2 Export the inventory and inspect packaged apps
 
@@ -53,9 +51,7 @@ Get-AppxPackage | Select-Object -First 10 Name, Version
 
 **Output interpretation:** CSV retains structured desktop application records. Appx output covers packages registered for the current user and is separate from the CSV.
 
-**Screenshot to capture:** `06-02-Application-Export.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Export the inventory and inspect packaged apps](../Images/03-Windows-System-Administration/06-02-Application-Export.png) -->
+![Export the inventory and inspect packaged apps](../Images/03-Windows-System-Administration/06-02-Application-Export.png)
 
 ## 5. Command Anatomy
 
