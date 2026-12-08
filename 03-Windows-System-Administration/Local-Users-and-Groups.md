@@ -29,11 +29,17 @@ Get-LocalUser | Select-Object Name, Enabled, LastLogon
 Get-LocalGroup | Select-Object Name, Description
 ```
 
-**Output interpretation:** Identify enabled and disabled accounts. A blank LastLogon does not by itself establish inactivity.
+**Output interpretation:**
 
-**Screenshot to capture:** `05-01-Local-Accounts.png` — show the command and relevant output.
+- `Get-LocalUser` retrieves local user accounts, including built-in and system-managed accounts.
+- The `Enabled` property indicates whether an account is enabled.
+- The `LastLogon` property displays the last recorded logon timestamp. A blank value does not necessarily establish inactivity.
+- `Get-LocalGroup` retrieves local security groups and their descriptions.
+- Local accounts and domain accounts are separate security principals.
+- The built-in local Administrator account can be disabled while authorized domain accounts retain administrative access to the workstation.
 
-<!-- Add after capture: ![Review local accounts and groups](../Images/03-Windows-System-Administration/05-01-Local-Accounts.png) -->
+
+![Review local accounts and groups](../Images/03-Windows-System-Administration/05-01-Local-Accounts.png)
 
 ### 4.2 Inspect local administrator membership
 
@@ -42,11 +48,16 @@ Get-LocalGroupMember -SID 'S-1-5-32-544' |
     Select-Object Name, ObjectClass, PrincipalSource
 ```
 
-**Output interpretation:** Identify direct members and their source. Nested domain groups require separate AD investigation to determine effective membership.
+**Output interpretation:**
 
-**Screenshot to capture:** `05-02-Local-Administrators.png` — show the command and relevant output.
+- `Name` identifies the user or group, including its originating domain or local computer.
+- `ObjectClass` distinguishes between individual users and groups.
+- `PrincipalSource` identifies whether the security principal originates from the local computer or Active Directory.
+- Disabled accounts can retain group membership.
+- The command identifies direct group members but does not recursively enumerate nested Active Directory groups.
+- Reviewing local administrator membership is useful for security auditing, access reviews and enforcing the principle of least privilege.
 
-<!-- Add after capture: ![Inspect local administrator membership](../Images/03-Windows-System-Administration/05-02-Local-Administrators.png) -->
+![Inspect local administrator membership](../Images/03-Windows-System-Administration/05-02-Local-Administrators.png)
 
 ## 5. Command Anatomy
 
