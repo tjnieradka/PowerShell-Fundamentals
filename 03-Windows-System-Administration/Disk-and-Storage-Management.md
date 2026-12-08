@@ -33,9 +33,7 @@ Get-Partition -DiskNumber 0 | Select-Object PartitionNumber, DriveLetter, Type,
 
 **Output interpretation:** Identify GPT/MBR and partition layout. Confirm disk number 0 exists before querying it; EFI and recovery partitions may lack drive letters.
 
-**Screenshot to capture:** `03-01-Disk-and-Partitions.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inspect disks and partitions](../Images/03-Windows-System-Administration/03-01-Disk-and-Partitions.png) -->
+![Inspect disks and partitions](../Images/03-Windows-System-Administration/03-01-Disk-and-Partitions.png)
 
 ### 4.2 Report volume capacity and free space
 
@@ -49,9 +47,7 @@ Get-Volume | Where-Object {$_.DriveLetter -and $_.Size -gt 0} |
 
 **Output interpretation:** Compare free capacity and percentage. Low free space warrants investigation; thresholds depend on workload.
 
-**Screenshot to capture:** `03-02-Volume-Capacity.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Report volume capacity and free space](../Images/03-Windows-System-Administration/03-02-Volume-Capacity.png) -->
+![Report volume capacity and free space](../Images/03-Windows-System-Administration/03-02-Volume-Capacity.png)
 
 ## 5. Command Anatomy
 
