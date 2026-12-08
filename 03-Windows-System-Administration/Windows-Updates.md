@@ -31,9 +31,8 @@ Get-HotFix | Sort-Object InstalledOn -Descending |
 
 **Output interpretation:** Review KB identifiers and installation dates. Missing or blank dates are possible. Compare with Settings > Windows Update > Update history.
 
-**Screenshot to capture:** `04-01-Installed-Hotfixes.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Review recently installed hotfixes](../Images/03-Windows-System-Administration/04-01-Installed-Hotfixes.png) -->
+![Review recently installed hotfixes](../Images/03-Windows-System-Administration/04-01-Installed-Hotfixes.png)
 
 ### 4.2 Review recent Windows Update events
 
@@ -46,9 +45,7 @@ Get-WinEvent -FilterHashtable @{
 
 **Output interpretation:** Inspect event messages for installation success or failure. If no events match, extend the time range; no matches do not prove updates are healthy.
 
-**Screenshot to capture:** `04-02-Windows-Update-Events.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Review recent Windows Update events](../Images/03-Windows-System-Administration/04-02-Windows-Update-Events.png) -->
+![Review recent Windows Update events](../Images/03-Windows-System-Administration/04-02-Windows-Update-Events.png)
 
 ### 4.3 Generate a readable update log (optional)
 
@@ -57,6 +54,11 @@ Get-WindowsUpdateLog -LogPath C:\PSLab\WindowsUpdate.log
 ```
 
 **Output interpretation:** Creates a diagnostic snapshot from ETL traces; it is not a live log. Use elevated Windows PowerShell 5.1 if needed.
+
+
+![Review recent Windows Update events](../Images/03-Windows-System-Administration/04-03-Windows-Update-Log.png)
+
+![Review recent Windows Update events](../Images/03-Windows-System-Administration/04-04-Windows-Update-Log.png)
 
 ## 5. Command Anatomy
 
