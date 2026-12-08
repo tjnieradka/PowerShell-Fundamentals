@@ -31,9 +31,7 @@ Get-Process | Sort-Object WorkingSet64 -Descending |
 
 **Output interpretation:** MemoryMiB is a new numeric property rounded to one decimal place.
 
-**Screenshot to capture:** `07-01-Calculated-Memory.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Convert process memory to MiB](../Images/02-Objects-and-Pipelines/07-01-Calculated-Memory.png) -->
+![Convert process memory to MiB](../Images/02-Objects-and-Pipelines/07-01-Calculated-Memory.png)
 
 ### 4.2 Create a disk capacity report
 
@@ -48,9 +46,7 @@ Get-CimInstance Win32_LogicalDisk -Filter "DriveType=3" |
 
 **Output interpretation:** Shows total capacity, free capacity and percentage free. The filter avoids division by zero.
 
-**Screenshot to capture:** `07-02-Calculated-Disk-Capacity.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Create a disk capacity report](../Images/02-Objects-and-Pipelines/07-02-Calculated-Disk-Capacity.png) -->
+![Create a disk capacity report](../Images/02-Objects-and-Pipelines/07-02-Calculated-Disk-Capacity.png)
 
 ## 5. Command Anatomy
 
