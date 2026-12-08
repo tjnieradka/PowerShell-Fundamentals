@@ -30,10 +30,8 @@ Get-Service | Where-Object Status -eq Stopped |
 ```
 
 **Output interpretation:** Shows up to ten stopped services in alphabetical display-name order. Stopped does not necessarily mean faulty.
-
-**Screenshot to capture:** `04-01-Stopped-Services.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Find stopped services](../Images/02-Objects-and-Pipelines/04-01-Stopped-Services.png) -->
+ 
+![Find stopped services](../Images/02-Objects-and-Pipelines/04-01-Stopped-Services.png)
 
 ### 4.2 Identify largest processes by working set
 
@@ -45,9 +43,7 @@ Get-Process | Where-Object {$_.WorkingSet64 -gt 100MB} |
 
 **Output interpretation:** Only processes above 100 MiB are included, ordered by resident working set.
 
-**Screenshot to capture:** `04-02-Process-Filtering.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Identify largest processes by working set](../Images/02-Objects-and-Pipelines/04-02-Process-Filtering.png) -->
+![Identify largest processes by working set](../Images/02-Objects-and-Pipelines/04-02-Process-Filtering.png)
 
 ## 5. Command Anatomy
 
