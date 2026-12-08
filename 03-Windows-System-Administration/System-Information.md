@@ -32,9 +32,8 @@ Get-ComputerInfo | Select-Object CsName, WindowsProductName,
 
 **Output interpretation:** Identify the computer, Windows release, build and installed RAM. WindowsProductName may report Windows 10 on some Windows 11 systems; use the build and display version as additional evidence.
 
-**Screenshot to capture:** `01-01-System-Inventory.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Identify the operating system and hardware](../Images/03-Windows-System-Administration/01-01-System-Inventory.png) -->
+![Identify the operating system and hardware](../Images/03-Windows-System-Administration/01-01-System-Inventory.png)
 
 ### 4.2 Check uptime and available memory
 
@@ -47,9 +46,7 @@ New-TimeSpan -Start $os.LastBootUpTime -End (Get-Date)
 
 **Output interpretation:** FreePhysicalMemory is reported in KiB, not bytes; dividing by 1024 gives MiB. Uptime is elapsed time since the reported boot time.
 
-**Screenshot to capture:** `01-02-Uptime-and-Memory.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Check uptime and available memory](../Images/03-Windows-System-Administration/01-02-Uptime-and-Memory.png) -->
+ ![Check uptime and available memory](../Images/03-Windows-System-Administration/01-02-Uptime-and-Memory.png)
 
 ## 5. Command Anatomy
 
