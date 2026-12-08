@@ -33,9 +33,7 @@ Get-Process | Sort-Object WorkingSet64 -Descending |
 
 **Output interpretation:** Use the PID to distinguish instances. A large working set or cumulative CPU time is a clue, not proof of a fault.
 
-**Screenshot to capture:** `02-01-Process-Resources.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Identify processes with large working sets](../Images/03-Windows-System-Administration/02-01-Process-Resources.png) -->
+![Identify processes with large working sets](../Images/03-Windows-System-Administration/02-01-Process-Resources.png)
 
 ### 4.2 Investigate the Print Spooler
 
@@ -48,9 +46,7 @@ Get-CimInstance Win32_Service -Filter "Name='Spooler'" |
 
 **Output interpretation:** Compare current state, configured startup mode and dependencies. A stopped service may be intentional.
 
-**Screenshot to capture:** `02-02-Service-Diagnostics.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Investigate the Print Spooler](../Images/03-Windows-System-Administration/02-02-Service-Diagnostics.png) -->
+![Investigate the Print Spooler](../Images/03-Windows-System-Administration/02-02-Service-Diagnostics.png)
 
 ### 4.3 Preview a service restart (optional)
 
