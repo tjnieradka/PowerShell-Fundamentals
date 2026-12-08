@@ -32,9 +32,7 @@ Get-Service -Name Spooler, EventLog
 
 **Output interpretation:** The first two commands are equivalent; the third passes two service names.
 
-**Screenshot to capture:** `03-01-Parameter-Arguments.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Compare named and positional arguments](../Images/02-Objects-and-Pipelines/03-01-Parameter-Arguments.png) -->
+ ![Compare named and positional arguments](../Images/02-Objects-and-Pipelines/03-01-Parameter-Arguments.png) 
 
 ### 4.2 Discover syntax and use switches
 
@@ -46,9 +44,7 @@ Get-ChildItem -Path C:\Windows -Filter *.exe -File
 
 **Output interpretation:** Only matching files are returned, not directories. Syntax shows available parameter combinations.
 
-**Screenshot to capture:** `03-02-Parameter-Syntax.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Discover syntax and use switches](../Images/02-Objects-and-Pipelines/03-02-Parameter-Syntax.png) -->
+![Discover syntax and use switches](../Images/02-Objects-and-Pipelines/03-02-Parameter-Syntax.png)
 
 ## 5. Command Anatomy
 
