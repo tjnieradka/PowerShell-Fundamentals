@@ -31,9 +31,7 @@ Get-Service | Where-Object Status -eq Running | Measure-Object
 
 **Output interpretation:** Group counts show service states; Measure-Object counts running services.
 
-**Screenshot to capture:** `06-01-Service-Summary.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Summarize service states](../Images/02-Objects-and-Pipelines/06-01-Service-Summary.png) -->
+![Summarize service states](../Images/02-Objects-and-Pipelines/06-01-Service-Summary.png)
 
 ### 4.2 Inventory logical disks
 
@@ -44,9 +42,7 @@ Get-CimInstance -ClassName Win32_LogicalDisk -Filter "DriveType=3" |
 
 **Output interpretation:** Lists fixed logical disks and capacity in bytes.
 
-**Screenshot to capture:** `06-02-Disk-Inventory.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inventory logical disks](../Images/02-Objects-and-Pipelines/06-02-Disk-Inventory.png) -->
+![Inventory logical disks](../Images/02-Objects-and-Pipelines/06-02-Disk-Inventory.png)
 
 ### 4.3 Transform service names
 
@@ -55,6 +51,8 @@ Get-Service -Name Spooler, EventLog | ForEach-Object {$_.Name.ToUpper()}
 ```
 
 **Output interpretation:** Returns uppercase strings, not service objects.
+
+![Display service names in upper case](../Images/02-Objects-and-Pipelines/06-03-Transform-Names.png)
 
 ## 5. Command Anatomy
 
