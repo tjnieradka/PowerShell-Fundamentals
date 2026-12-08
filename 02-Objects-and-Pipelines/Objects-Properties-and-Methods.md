@@ -32,9 +32,16 @@ $process | Select-Object Name, Id, CPU, WorkingSet64
 
 **Output interpretation:** The current PowerShell process has numeric and text properties. CPU is cumulative processor time in seconds, not current utilization.
 
-**Screenshot to capture:** `02-01-Process-Properties.png` — show the command and relevant output.
+![Inspect a process](../Images/02-Objects-and-Pipelines/02-01-Process-Properties.png)  
 
-<!-- Add after capture: ![Inspect a process](../Images/02-Objects-and-Pipelines/02-01-Process-Properties.png) -->
+![Inspect a process](../Images/02-Objects-and-Pipelines/02-02-Process-Properties.png)
+
+The WorkingSet64 property represents the amount of physical memory currently resident in a process's working set, expressed in bytes as a 64-bit integer.  This property is particularly useful when troubleshooting workstation performance and identifying processes with high physical memory usage.
+The raw value can be converted into MiB:
+
+`$process.WorkingSet64 / 1MB`
+
+A high working set does not necessarily indicate a performance problem, as it can include shared memory pages.
 
 ### 4.2 Access properties and call a read-only method
 
@@ -47,9 +54,8 @@ $process | Get-Member -MemberType Method
 
 **Output interpretation:** Dot notation returns individual values; GetType() returns type information.
 
-**Screenshot to capture:** `02-02-Object-Methods.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Access properties and call a read-only method](../Images/02-Objects-and-Pipelines/02-02-Object-Methods.png) -->
+![Access properties and call a read-only method](../Images/02-Objects-and-Pipelines/02-03-Object-Methods.png)
 
 ## 5. Command Anatomy
 
