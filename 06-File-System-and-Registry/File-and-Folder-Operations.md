@@ -38,9 +38,7 @@ Test-Path -LiteralPath "$work\archive.log"
 
 **Output interpretation:** The original and renamed copy should exist. The timestamped folder isolates each run. Keep the same session for exercise 4.2.
 
-**Screenshot to capture:** `02-01-File-Operations.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Create and manipulate practice files](../Images/06-File-System-and-Registry/02-01-File-Operations.png) -->
+![Create and manipulate practice files](../Images/06-File-System-and-Registry/02-01-File-Operations.png)
 
 ### 4.2 Find logs and preview deletion
 
@@ -53,9 +51,7 @@ Remove-Item -LiteralPath "$work\archive.log" -WhatIf
 
 **Output interpretation:** Length is in bytes. WhatIf previews removal without deleting the file.
 
-**Screenshot to capture:** `02-02-File-Search-and-WhatIf.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Find logs and preview deletion](../Images/06-File-System-and-Registry/02-02-File-Search-and-WhatIf.png) -->
+![Find logs and preview deletion](../Images/06-File-System-and-Registry/02-02-File-Search-and-WhatIf.png)
 
 ## 5. Command Anatomy
 
