@@ -38,9 +38,7 @@ Get-WinEvent -ListLog System, Application, Security |
 
 **Output interpretation:** RecordCount is the number of retained records, not the lifetime event count. LogMode describes retention behaviour.
 
-**Screenshot to capture:** `01-01-Event-Log-Inventory.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Discover core logs](../Images/04-Event-Logs-and-Troubleshooting/01-01-Event-Log-Inventory.png) -->
+![Discover core logs](../Images/04-Event-Logs-and-Troubleshooting/01-01-Event-Log-Inventory.png)
 
 ### 4.2 Inspect recent system events
 
@@ -55,9 +53,10 @@ Get-WinEvent -LogName System -MaxEvents 1 |
 
 **Output interpretation:** The first query provides a summary; the second shows the full message of the newest event at query time.
 
-**Screenshot to capture:** `01-02-System-Event-Details.png` — show the command and relevant output.
+**Observed lab results:**
+The detailed event query returned DNS Client Event ID 8015, indicating that the workstation was unable to register its DNS resource records because the update request timed out. This example demonstrates how the Message property provides additional diagnostic information, including affected network interfaces, DNS server addresses, possible causes and suggested remediation steps. The event was captured from an isolated Windows 11 virtual machine used for administrative and troubleshooting exercises.
 
-<!-- Add after capture: ![Inspect recent system events](../Images/04-Event-Logs-and-Troubleshooting/01-02-System-Event-Details.png) -->
+![Inspect recent system events](../Images/04-Event-Logs-and-Troubleshooting/01-02-System-Event-Details.png)
 
 ## 5. Command Anatomy
 
