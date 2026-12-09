@@ -39,7 +39,7 @@ Get-WinEvent -FilterHashtable $filter -MaxEvents 20 |
 
 **Screenshot to capture:** `02-01-Recent-System-Errors.png` — show the command and relevant output.
 
-<!-- Add after capture: ![Find recent system errors and warnings](../Images/04-Event-Logs-and-Troubleshooting/02-01-Recent-System-Errors.png) -->
+![Find recent system errors and warnings](../Images/04-Event-Logs-and-Troubleshooting/02-01-Recent-System-Errors.png)
 
 ### 4.2 Summarize service-related events
 
@@ -54,9 +54,7 @@ Get-WinEvent -FilterHashtable @{
 
 **Output interpretation:** Name contains the grouped event ID. Counts describe retained matching records within the time window, not necessarily distinct incidents.
 
-**Screenshot to capture:** `02-02-Service-Event-Summary.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Summarize service-related events](../Images/04-Event-Logs-and-Troubleshooting/02-02-Service-Event-Summary.png) -->
+![Summarize service-related events](../Images/04-Event-Logs-and-Troubleshooting/02-02-Service-Event-Summary.png)
 
 ## 5. Command Anatomy
 
