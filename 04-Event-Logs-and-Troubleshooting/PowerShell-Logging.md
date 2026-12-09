@@ -35,9 +35,7 @@ Get-Content -LiteralPath $transcript -Tail 15
 
 **Output interpretation:** Review the recorded commands and output. Append preserves earlier transcript content. If a transcript is already active, use a separate session or finish it first.
 
-**Screenshot to capture:** `05-01-Support-Transcript.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Capture a short diagnostic transcript](../Images/04-Event-Logs-and-Troubleshooting/05-01-Support-Transcript.png) -->
+![Capture a short diagnostic transcript](../Images/04-Event-Logs-and-Troubleshooting/05-01-Support-Transcript.png)
 
 ### 4.2 Write a timestamped support log
 
@@ -51,9 +49,7 @@ Get-Content -LiteralPath $logPath -Tail 5
 
 **Output interpretation:** Each successful run appends a timestamped service status entry. INFO is a label chosen by the script, not an event log severity.
 
-**Screenshot to capture:** `05-02-Timestamped-Support-Log.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Write a timestamped support log](../Images/04-Event-Logs-and-Troubleshooting/05-02-Timestamped-Support-Log.png) -->
+![Write a timestamped support log](../Images/04-Event-Logs-and-Troubleshooting/05-02-Timestamped-Support-Log.png)
 
 ### 4.3 Inspect PowerShell operational events (optional)
 
@@ -63,6 +59,8 @@ Get-WinEvent -LogName 'Microsoft-Windows-PowerShell/Operational' -MaxEvents 10 |
 ```
 
 **Output interpretation:** Review available events. The absence of 4103 or 4104 does not establish that PowerShell was unused. No policy changes are required.
+
+![Display PowerShell Operational Events](../Images/04-Event-Logs-and-Troubleshooting/05-03-PowerShell-Operational-Events.png)
 
 ## 5. Command Anatomy
 
