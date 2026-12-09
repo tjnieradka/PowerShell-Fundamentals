@@ -45,9 +45,7 @@ Get-WinEvent -FilterHashtable @{
 
 **Output interpretation:** Verify the provider against the reference table. Inspect messages for the event relevant to the reported issue.
 
-**Screenshot to capture:** `03-01-Common-System-Events.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Review shutdown and service events](../Images/04-Event-Logs-and-Troubleshooting/03-01-Common-System-Events.png) -->
+![Review shutdown and service events](../Images/04-Event-Logs-and-Troubleshooting/03-01-Common-System-Events.png)
 
 ### 4.2 Review authentication events
 
@@ -63,9 +61,7 @@ Get-WinEvent -FilterHashtable @{
 
 **Output interpretation:** Successful and failed logons depend on audit policy and retained history. Do not deliberately fail logons or lock accounts to populate the screenshot.
 
-**Screenshot to capture:** `03-02-Authentication-Events.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Review authentication events](../Images/04-Event-Logs-and-Troubleshooting/03-02-Authentication-Events.png) -->
+![Review authentication events](../Images/04-Event-Logs-and-Troubleshooting/03-02-Authentication-Events.png)
 
 ## 5. Command Anatomy
 
