@@ -35,9 +35,7 @@ Get-ItemPropertyValue -LiteralPath $key -Name CurrentBuild
 
 **Output interpretation:** CurrentBuild and UBR identify the build and revision. DisplayVersion is the release label.
 
-**Screenshot to capture:** `04-01-Windows-Registry-Version.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Read Windows version information](../Images/06-File-System-and-Registry/04-01-Windows-Registry-Version.png) -->
+![Read Windows version information](../Images/06-File-System-and-Registry/04-01-Windows-Registry-Version.png)
 
 ### 4.2 Inspect Remote Desktop configuration
 
@@ -50,9 +48,7 @@ Get-ChildItem -LiteralPath $key | Select-Object -First 8 PSChildName
 
 **Output interpretation:** fDenyTSConnections is normally 1 when incoming RDP is disabled and 0 when enabled. This alone does not prove RDP connectivity; policy, firewall and service state also matter.
 
-**Screenshot to capture:** `04-02-RDP-Registry-Query.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect Remote Desktop configuration](../Images/06-File-System-and-Registry/04-02-RDP-Registry-Query.png) -->
+![Inspect Remote Desktop configuration](../Images/06-File-System-and-Registry/04-02-RDP-Registry-Query.png)
 
 ## 5. Command Anatomy
 
