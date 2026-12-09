@@ -32,10 +32,7 @@ Resolve-DnsName -Name '_ldap._tcp.dc._msdcs.tntechdemo01.com' -Type SRV -Server 
 
 **Output interpretation:** Compare the default lookup with the explicit AD DNS server. SRV results should identify domain controllers and service ports. The previous warning listed 192.168.10.1; verify current settings rather than assuming they are unchanged. Successful resolution does not prove dynamic registration works.
 
-**Screenshot to capture:** `03-01-AD-DNS-Resolution.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Compare configured DNS with direct AD DNS queries](../Images/05-Network-Administration/03-01-AD-DNS-Resolution.png) -->
-
+![Compare configured DNS with direct AD DNS queries](../Images/05-Network-Administration/03-01-AD-DNS-Resolution.png)
 ### 4.2 Inspect DNS cache and recent registration warnings
 
 ```powershell
@@ -49,9 +46,7 @@ Get-WinEvent -FilterHashtable @{
 
 **Output interpretation:** Cache entries may vary. Review the latest matching warning, if retained, for the adapter and DNS server involved. No matching events is a valid outcome; do not create a fault.
 
-**Screenshot to capture:** `03-02-DNS-Cache-and-Warning.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect DNS cache and recent registration warnings](../Images/05-Network-Administration/03-02-DNS-Cache-and-Warning.png) -->
+![Inspect DNS cache and recent registration warnings](../Images/05-Network-Administration/03-02-DNS-Cache-and-Warning.png)
 
 ## 5. Command Anatomy
 
