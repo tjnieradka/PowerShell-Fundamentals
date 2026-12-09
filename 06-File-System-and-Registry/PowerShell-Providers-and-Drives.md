@@ -32,9 +32,7 @@ Get-PSDrive | Select-Object Name, Provider, Root
 
 **Output interpretation:** Compare provider names and drive roots. A PowerShell drive need not represent a physical disk.
 
-**Screenshot to capture:** `01-01-Providers-and-Drives.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Discover providers and drives](../Images/06-File-System-and-Registry/01-01-Providers-and-Drives.png) -->
+![Discover providers and drives](../Images/06-File-System-and-Registry/01-01-Providers-and-Drives.png)
 
 ### 4.2 Navigate different data stores
 
@@ -48,9 +46,7 @@ Set-Location C:\PSLab
 
 **Output interpretation:** The same item commands work across providers. Only environment variable names are displayed to avoid exposing values.
 
-**Screenshot to capture:** `01-02-Provider-Navigation.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Navigate different data stores](../Images/06-File-System-and-Registry/01-02-Provider-Navigation.png) -->
+![Navigate different data stores](../Images/06-File-System-and-Registry/01-02-Provider-Navigation.png)
 
 ## 5. Command Anatomy
 
