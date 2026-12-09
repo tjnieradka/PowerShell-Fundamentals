@@ -31,10 +31,9 @@ Get-NetIPConfiguration
 ```
 
 **Output interpretation:** Identify the active adapter, IPv4 address, gateway and DNS server. Compare with the intended lab configuration.
+InterfaceIndex (ifIndex): A numeric identifier assigned by Windows to a network interface. It allows administrators to correlate adapter information, IP addresses, DNS settings and routing entries across different networking cmdlets.
 
-**Screenshot to capture:** `01-01-Adapter-and-IP-Configuration.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect adapters and IP configuration](../Images/05-Network-Administration/01-01-Adapter-and-IP-Configuration.png) -->
+![Inspect adapters and IP configuration](../Images/05-Network-Administration/01-01-Adapter-and-IP-Configuration.png)
 
 ### 4.2 Review IPv4 addresses and adapter counters
 
@@ -47,9 +46,7 @@ Get-NetAdapterStatistics |
 
 **Output interpretation:** PrefixLength describes the subnet; PrefixOrigin indicates how the prefix was obtained. Counters are cumulative; compare samples over time before concluding there is a fault.
 
-**Screenshot to capture:** `01-02-IPv4-and-Adapter-Statistics.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Review IPv4 addresses and adapter counters](../Images/05-Network-Administration/01-02-IPv4-and-Adapter-Statistics.png) -->
+![Review IPv4 addresses and adapter counters](../Images/05-Network-Administration/01-02-IPv4-and-Adapter-Statistics.png)
 
 ## 5. Command Anatomy
 
