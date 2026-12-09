@@ -33,9 +33,7 @@ $acl.Access | Select-Object IdentityReference, FileSystemRights,
 
 **Output interpretation:** Identify the owner and distinguish inherited from explicit rules. AreAccessRulesProtected=True means inheritance is protected.
 
-**Screenshot to capture:** `03-01-Directory-ACL.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect directory ownership and ACL](../Images/06-File-System-and-Registry/03-01-Directory-ACL.png) -->
+![Inspect directory ownership and ACL](../Images/06-File-System-and-Registry/03-01-Directory-ACL.png)
 
 ### 4.2 Inspect explicit access entries
 
@@ -49,9 +47,7 @@ icacls.exe C:\PSLab
 
 **Output interpretation:** An empty explicit-rule result is valid if all entries are inherited. icacls provides an alternative compact representation.
 
-**Screenshot to capture:** `03-02-Explicit-Permissions.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect explicit access entries](../Images/06-File-System-and-Registry/03-02-Explicit-Permissions.png) -->
+![Inspect explicit access entries](../Images/06-File-System-and-Registry/03-02-Explicit-Permissions.png)
 
 ## 5. Command Anatomy
 
