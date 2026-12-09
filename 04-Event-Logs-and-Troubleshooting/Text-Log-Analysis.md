@@ -33,9 +33,7 @@ Get-Content -LiteralPath $log -Tail 10
 
 **Output interpretation:** Shows the final ten lines of the saved snapshot. These are not guaranteed to be the latest events by timestamp.
 
-**Screenshot to capture:** `04-01-Update-Log-Tail.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Inspect the end of the update log](../Images/04-Event-Logs-and-Troubleshooting/04-01-Update-Log-Tail.png) -->
+![Inspect the end of the update log](../Images/04-Event-Logs-and-Troubleshooting/04-01-Update-Log-Tail.png)
 
 ### 4.2 Search for possible errors
 
@@ -47,9 +45,7 @@ Select-String -LiteralPath $log -Pattern 'error', 'failed' -SimpleMatch |
 
 **Output interpretation:** Inspect the matching lines. Words such as error can appear in benign messages. No matches does not establish update health.
 
-**Screenshot to capture:** `04-02-Update-Log-Search.png` — show the command and relevant output.
-
-<!-- Add after capture: ![Search for possible errors](../Images/04-Event-Logs-and-Troubleshooting/04-02-Update-Log-Search.png) -->
+![Search for possible errors](../Images/04-Event-Logs-and-Troubleshooting/04-02-Update-Log-Search.png)
 
 ### 4.3 Read surrounding context (optional)
 
@@ -59,6 +55,8 @@ Select-String -LiteralPath $log -Pattern 'failed' -SimpleMatch -Context 2,2 |
 ```
 
 **Output interpretation:** Displays matching lines with up to two preceding and two following lines. If no matches exist, use a keyword present in your log.
+
+![Read surrounding context](../Images/04-Event-Logs-and-Troubleshooting/04-03-Read-Surrounding-Context.png)
 
 ## 5. Command Anatomy
 
