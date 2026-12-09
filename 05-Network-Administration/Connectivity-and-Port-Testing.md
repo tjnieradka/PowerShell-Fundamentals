@@ -30,9 +30,7 @@ Test-NetConnection -ComputerName 192.168.10.10 -InformationLevel Detailed
 
 **Output interpretation:** Review PingSucceeded, source address and interface. Verify these addresses against current lab configuration. A blocked ICMP reply does not prove a host is offline.
 
-**Screenshot to capture:** `02-01-Connectivity-Tests.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Test gateway and domain controller reachability](../Images/05-Network-Administration/02-01-Connectivity-Tests.png) -->
+![Test gateway and domain controller reachability](../Images/05-Network-Administration/02-01-Connectivity-Tests.png)
 
 ### 4.2 Test service ports
 
@@ -41,11 +39,9 @@ Test-NetConnection -ComputerName 192.168.10.10 -Port 389
 Test-NetConnection -ComputerName 192.168.20.10 -Port 80
 ```
 
-**Output interpretation:** TcpTestSucceeded indicates whether the TCP handshake succeeded. Port 389 is LDAP on the domain controller; port 80 is HTTP on the Ubuntu DMZ server if still configured. Failure may reflect routing, filtering or a service not listening.
+**Output interpretation:** TcpTestSucceeded indicates whether the TCP handshake succeeded. Port 389 is LDAP on the domain controller; port 80 is HTTP on the Ubuntu DMZ server if still configured. Failure may reflect routing, filtering or a service not listening.  In the screenshot below, the failure occurred because the Ubuntu server was offline initially. 
 
-**Screenshot to capture:** `02-02-TCP-Port-Tests.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Test service ports](../Images/05-Network-Administration/02-02-TCP-Port-Tests.png) -->
+![Test service ports](../Images/05-Network-Administration/02-02-TCP-Port-Tests.png)
 
 ## 5. Command Anatomy
 
