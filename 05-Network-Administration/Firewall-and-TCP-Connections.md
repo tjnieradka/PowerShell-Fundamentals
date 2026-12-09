@@ -35,9 +35,8 @@ Get-NetFirewallRule -PolicyStore ActiveStore -Enabled True -Direction Inbound |
 
 **Output interpretation:** Compare the active network category with profile settings. The rules shown are a sample of enabled inbound rules, not a complete determination of allowed traffic.
 
-**Screenshot to capture:** `04-01-Firewall-Profiles-and-Rules.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Inspect firewall profiles and inbound rules](../Images/05-Network-Administration/04-01-Firewall-Profiles-and-Rules.png) -->
+![Inspect firewall profiles and inbound rules](../Images/05-Network-Administration/04-01-Firewall-Profiles-and-Rules.png)
 
 ### 4.2 Inspect TCP listeners and established connections
 
@@ -52,9 +51,7 @@ Get-NetTCPConnection -State Established |
 
 **Output interpretation:** Listen indicates a socket waiting for connections; Established indicates an active TCP session. 0.0.0.0 or :: represents a wildcard bind. Process names may be blank if a process exits during the query. No established connections is possible.
 
-**Screenshot to capture:** `04-02-TCP-Connections.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect TCP listeners and established connections](../Images/05-Network-Administration/04-02-TCP-Connections.png) -->
+![Inspect TCP listeners and established connections](../Images/05-Network-Administration/04-02-TCP-Connections.png)
 
 ## 5. Command Anatomy
 
