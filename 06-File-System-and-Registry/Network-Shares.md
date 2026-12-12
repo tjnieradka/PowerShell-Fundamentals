@@ -34,9 +34,7 @@ Get-SmbShareAccess -Name 'C$' |
 
 **Output interpretation:** Run elevated. C$ is a built-in administrative share when present; if absent, skip its access query. Hidden shares end in $. Do not create or enable shares for this exercise.
 
-**Screenshot to capture:** `05-01-SMB-Shares-and-Access.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect local shares and permissions](../Images/06-File-System-and-Registry/05-01-SMB-Shares-and-Access.png) -->
+![Inspect local shares and permissions](../Images/06-File-System-and-Registry/05-01-SMB-Shares-and-Access.png)
 
 ### 4.2 Inspect domain share access and client connections
 
@@ -47,11 +45,18 @@ Get-SmbConnection | Select-Object ServerName, ShareName, Dialect
 Get-SmbMapping | Select-Object LocalPath, RemotePath, Status
 ```
 
-**Output interpretation:** NETLOGON is a standard domain controller share; the DC must be online and DNS/authentication working. A successful TCP test does not prove share authorization. Empty mapping output is normal if no drives are mapped.
+**Output interpretation:**
 
-**Screenshot to capture:** `05-02-SMB-Client-Connectivity.png` — show commands and relevant output.
+- `TcpTestSucceeded: True` confirms TCP connectivity to the remote SMB service on port 445.
+- `Test-Path` returning `True` confirms that the NETLOGON UNC path is accessible.
+- `Get-SmbConnection` displays established SMB connections, including the remote server, share name and negotiated SMB dialect.
+- The `Dialect` property identifies the negotiated SMB protocol version. In this lab, SMB 3.1.1 is used.
+- The existing SYSVOL connection is consistent with normal Active Directory and Group Policy operations.
+- `Get-SmbMapping` displays SMB client mappings. No output indicates that no SMB mappings are visible in the current session.
+- Direct UNC path access does not require a mapped network drive.
 
-<!-- Add after capture: ![Inspect domain share access and client connections](../Images/06-File-System-and-Registry/05-02-SMB-Client-Connectivity.png) -->
+
+![Inspect domain share access and client connections](../Images/06-File-System-and-Registry/05-02-SMB-Client-Connectivity.png)
 
 ## 5. Command Anatomy
 
