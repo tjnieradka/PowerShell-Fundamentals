@@ -33,9 +33,7 @@ $class.CimClassProperties | Select-Object Name, CimType
 
 **Output interpretation:** The first query discovers disk-related classes; the second shows available properties and types, not actual disk values.
 
-**Screenshot to capture:** `02-01-CIM-Class-Discovery.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Discover classes and properties](../Images/07-WMI-and-CIM/02-01-CIM-Class-Discovery.png) -->
+![Discover classes and properties](../Images/07-WMI-and-CIM/02-01-CIM-Class-Discovery.png)
 
 ### 4.2 Compare WQL filtering approaches
 
@@ -50,9 +48,7 @@ Get-CimInstance -ClassName Win32_Service -Filter "Name LIKE '%audio%'" |
 
 **Output interpretation:** DriveType 3 means local fixed disk. Both disk queries should return comparable results. WQL LIKE uses % as a wildcard, unlike PowerShell -like which uses *.
 
-**Screenshot to capture:** `02-02-WQL-Filtering.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Compare WQL filtering approaches](../Images/07-WMI-and-CIM/02-02-WQL-Filtering.png) -->
+![Compare WQL filtering approaches](../Images/07-WMI-and-CIM/02-02-WQL-Filtering.png)
 
 ## 5. Command Anatomy
 
