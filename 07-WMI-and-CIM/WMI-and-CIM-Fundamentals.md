@@ -33,9 +33,7 @@ Get-WmiObject -Class Win32_OperatingSystem |
 
 **Output interpretation:** Both queries should describe the same operating system. Run the legacy example only in Windows PowerShell 5.1.
 
-**Screenshot to capture:** `01-01-CIM-and-WMI-Comparison.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Compare modern and legacy queries](../Images/07-WMI-and-CIM/01-01-CIM-and-WMI-Comparison.png) -->
+![Compare modern and legacy queries](../Images/07-WMI-and-CIM/01-01-CIM-and-WMI-Comparison.png)
 
 ### 4.2 Inspect a CIM instance
 
@@ -48,9 +46,7 @@ $os | Get-Member -MemberType Property | Select-Object -First 10 Name, Definition
 
 **Output interpretation:** The object is a CimInstance. System properties identify its class and namespace; Get-Member exposes available properties.
 
-**Screenshot to capture:** `01-02-CIM-Instance-Properties.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect a CIM instance](../Images/07-WMI-and-CIM/01-02-CIM-Instance-Properties.png) -->
+![Inspect a CIM instance](../Images/07-WMI-and-CIM/01-02-CIM-Instance-Properties.png)
 
 ## 5. Command Anatomy
 
