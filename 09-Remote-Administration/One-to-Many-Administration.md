@@ -37,9 +37,7 @@ Invoke-Command -ComputerName $computers -ScriptBlock {
 
 **Output interpretation:** Each successful target returns its OS caption and boot time. PSComputerName identifies the source. Output order may vary; missing rows or errors require separate investigation.
 
-**Screenshot to capture:** `03-01-Multi-Server-Inventory.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Collect inventory from multiple servers](../Images/09-Remote-Administration/03-01-Multi-Server-Inventory.png) -->
+![Collect inventory from multiple servers](../Images/09-Remote-Administration/03-01-Multi-Server-Inventory.png)
 
 ### 4.2 Pass a local variable to remote commands
 
@@ -54,9 +52,9 @@ Invoke-Command -ComputerName $computers -ScriptBlock {
 
 **Output interpretation:** The WinRM service status is returned from each reachable target. $using:service supplies the local service name. ThrottleLimit 2 allows up to two concurrent connections, not two total targets.
 
-**Screenshot to capture:** `03-02-Remote-Service-Status.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Pass a local variable to remote commands](../Images/09-Remote-Administration/03-02-Remote-Service-Status.png) -->
+
+![Pass a local variable to remote commands](../Images/09-Remote-Administration/03-02-Remote-Service-Status.png)
 
 ## 5. Command Anatomy
 
