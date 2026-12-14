@@ -37,9 +37,9 @@ Get-NetConnectionProfile
 
 **Output interpretation:** Running indicates WinRM is active. Listener output identifies transport, port and listening addresses. DomainAuthenticated indicates a domain network profile; it does not prove remoting authorization.
 
-**Screenshot to capture:** `01-01-WinRM-Configuration.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Inspect target configuration](../Images/09-Remote-Administration/01-01-WinRM-Configuration.png) -->
+
+![Inspect target configuration](../Images/09-Remote-Administration/01-01-WinRM-Configuration.png)
 
 ### 4.2 Enable remoting if required (optional)
 
@@ -49,11 +49,8 @@ Run locally on VANEC1-W2022 elevated, only if remoting is not already configured
 Enable-PSRemoting -Force
 ```
 
-**Output interpretation:** The command configures WinRM, listeners, firewall exceptions and PowerShell endpoints. Successful completion is not proof that the client can connect; verify in the next exercise.
+** Expected Output:** The command configures WinRM, listeners, firewall exceptions and PowerShell endpoints. Successful completion is not proof that the client can connect; verify in the next exercise.
 
-**Screenshot to capture:** `01-02-Enable-Remoting.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Enable remoting if required (optional)](../Images/09-Remote-Administration/01-02-Enable-Remoting.png) -->
 
 ### 4.3 Test from the client
 
@@ -66,9 +63,7 @@ Test-NetConnection VANEC1-W2022 -Port 5985
 
 **Output interpretation:** Test-WSMan returns service identity information if the endpoint responds. TcpTestSucceeded True confirms TCP 5985 reachability, not authorization to execute commands.
 
-**Screenshot to capture:** `01-03-WinRM-Connectivity.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Test from the client](../Images/09-Remote-Administration/01-03-WinRM-Connectivity.png) -->
+![Test from the client](../Images/09-Remote-Administration/01-03-WinRM-Connectivity.png)
 
 ## 5. Command Anatomy
 
