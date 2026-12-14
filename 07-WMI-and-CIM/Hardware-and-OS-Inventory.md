@@ -37,9 +37,7 @@ Get-CimInstance Win32_BIOS |
 
 **Output interpretation:** RAM is reported in bytes and converted to GiB. Core and logical processor counts describe the CPU resources visible to the guest.
 
-**Screenshot to capture:** `03-01-Hardware-Inventory.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Collect hardware inventory](../Images/07-WMI-and-CIM/03-01-Hardware-Inventory.png) -->
+![Collect hardware inventory](../Images/07-WMI-and-CIM/03-01-Hardware-Inventory.png)
 
 ### 4.2 Combine OS and computer information
 
@@ -59,9 +57,7 @@ $os = Get-CimInstance Win32_OperatingSystem
 
 **Output interpretation:** The custom object combines two sources into one report. FreePhysicalMemory is in KiB, so dividing its numeric value by 1MB (1048576) converts KiB to GiB. It is not necessarily identical to Task Manager available memory.
 
-**Screenshot to capture:** `03-02-Combined-System-Inventory.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Combine OS and computer information](../Images/07-WMI-and-CIM/03-02-Combined-System-Inventory.png) -->
+![Combine OS and computer information](../Images/07-WMI-and-CIM/03-02-Combined-System-Inventory.png)
 
 ## 5. Command Anatomy
 
