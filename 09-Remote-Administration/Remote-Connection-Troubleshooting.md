@@ -37,9 +37,7 @@ Test-WSMan VANEC1-W2022
 
 **Output interpretation:** DNS should resolve VANEC1-W2022 to its lab address. TcpTestSucceeded True confirms port reachability. Test-WSMan confirms a WS-Management response; neither proves session authorization. Ping alone is insufficient.
 
-**Screenshot to capture:** `04-01-Remote-Connectivity-Checks.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Check DNS and TCP connectivity](../Images/09-Remote-Administration/04-01-Remote-Connectivity-Checks.png) -->
+![Check DNS and TCP connectivity](../Images/09-Remote-Administration/04-01-Remote-Connectivity-Checks.png)
 
 ### 4.2 Inspect the target locally
 
@@ -69,9 +67,23 @@ Test-ComputerSecureChannel -Verbose
 
 **Output interpretation:** whoami identifies the current account; klist lists cached Kerberos tickets (absence of a specific ticket is not proof of failure). True from Test-ComputerSecureChannel indicates the member computer trust test succeeded, not that the user has remote access.
 
-**Screenshot to capture:** `04-03-Domain-Authentication-Checks.png` — show commands and relevant output.
+**Lab observation and resolution:** Although domain controller discovery, Kerberos ticket availability, Netlogon service status and time synchronization checks were successful, `Test-ComputerSecureChannel` consistently returned `False`.
 
-<!-- Add after capture: ![Check domain authentication](../Images/09-Remote-Administration/04-03-Domain-Authentication-Checks.png) -->
+The computer's secure channel was successfully repaired using `Test-ComputerSecureChannel -Repair` with authorized domain administrator credentials. Removing and rejoining the computer to the domain was not required.
+
+VMware virtual machine suspension was suspected as a contributing factor, but the underlying root cause was not conclusively established.
+
+![Check domain authentication](../Images/09-Remote-Administration/04-03a1-Domain-Authentication-Checks.png)
+
+![Check domain authentication](../Images/09-Remote-Administration/04-03a2-Domain-Authentication-Checks.png)
+
+![Run diagnostics](../Images/09-Remote-Administration/04-03b-Secure-Channel-Diagnostics.png)
+
+![Check domain authentication again](../Images/09-Remote-Administration/04-03c-Secure-Channel-Failure.png)
+
+![Repair secure channel](../Images/09-Remote-Administration/04-03d-Secure-Channel-Repair.png) 
+
+![Check domain authentication again](../Images/09-Remote-Administration/04-03e-Secure-Channel-Verification.png)
 
 ### 4.4 Review WinRM event logs
 
@@ -83,9 +95,7 @@ Get-WinEvent -LogName Microsoft-Windows-WinRM/Operational -MaxEvents 10
 
 **Output interpretation:** Inspect timestamps, IDs and messages around the connection attempt. Recent events may be informational; no matching errors does not establish that remoting is healthy.
 
-**Screenshot to capture:** `04-04-WinRM-Events.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Review WinRM event logs](../Images/09-Remote-Administration/04-04-WinRM-Events.png) -->
+![Review WinRM event logs](../Images/09-Remote-Administration/04-04-WinRM-Events.png)
 
 ## 5. Command Anatomy
 
