@@ -36,7 +36,7 @@ Enter-PSSession -ComputerName VANEC1-W2022
 
 **Screenshot to capture:** `02-01-Enter-PSSession.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Open a remote session](../Images/09-Remote-Administration/02-01-Enter-PSSession.png) -->
+![Open a remote session](../Images/09-Remote-Administration/02-01-Enter-PSSession.png)
 
 ### 4.2 Inspect the remote system
 
@@ -50,9 +50,7 @@ Get-CimInstance Win32_OperatingSystem | Select-Object Caption, LastBootUpTime
 
 **Output interpretation:** hostname confirms the execution host. WinRM status, OS caption and last boot time describe the remote server, not the client.
 
-**Screenshot to capture:** `02-02-Remote-System-Inspection.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect the remote system](../Images/09-Remote-Administration/02-02-Remote-System-Inspection.png) -->
+ ![Inspect the remote system](../Images/09-Remote-Administration/02-02-Remote-System-Inspection.png)
 
 ### 4.3 Exit and manage persistent sessions
 
@@ -67,9 +65,7 @@ Remove-PSSession -Session $s
 
 **Output interpretation:** Exit-PSSession restores the local prompt. The hostname returned by Invoke-Command identifies the remote host. Remove-PSSession closes the reusable session.
 
-**Screenshot to capture:** `02-03-Persistent-Session.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Exit and manage persistent sessions](../Images/09-Remote-Administration/02-03-Persistent-Session.png) -->
+![Exit and manage persistent sessions](../Images/09-Remote-Administration/02-03-Persistent-Session.png)
 
 ## 5. Command Anatomy
 
