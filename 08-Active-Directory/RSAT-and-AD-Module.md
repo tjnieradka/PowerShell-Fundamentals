@@ -23,7 +23,7 @@ RSAT provides management tools on Windows clients. The ActiveDirectory module no
 
 ## 4. Hands-on Exercises
 
-### 4.1 Check RSAT and module availability
+### 4.1a Check RSAT and module availability
 
 ```powershell
 Get-WindowsCapability -Online -Name 'Rsat.ActiveDirectory*' |
@@ -33,9 +33,23 @@ Get-Module -ListAvailable ActiveDirectory | Select-Object Name, Version
 
 **Output interpretation:** Installed indicates the capability is present; module discovery confirms availability. If absent, use the optional installation instructions in section 6 before continuing.
 
-**Screenshot to capture:** `01-01-RSAT-Status.png` — show commands and relevant output.
+![Check RSAT and module availability](../Images/08-Active-Directory/01-01-RSAT-Status.png)
 
-<!-- Add after capture: ![Check RSAT and module availability](../Images/08-Active-Directory/01-01-RSAT-Status.png) -->
+### 4.1b Install RSAT Capability
+
+```powershell
+Add-WindowsCapability -Online -Name 'Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0'
+Get-WindowsCapability -Online -Name 'Rsat.ActiveDirectory*' |
+    Select-Object Name, State
+Get-Module -ListAvailable ActiveDirectory |
+    Select-Object Name, Version
+Import-Module ActiveDirectory
+Get-Module ActiveDirectory |
+    Select-Object Name, Version
+```
+**Output interpretation:**
+
+![Check RSAT and module availability](../Images/08-Active-Directory/01-02-RSAT-Status.png) 
 
 ### 4.2 Discover domain and controller
 
@@ -48,9 +62,7 @@ Test-NetConnection -ComputerName vandc1-w2022.tntechdemo01.com -Port 9389
 
 **Output interpretation:** DNSRoot identifies the domain, DistinguishedName is its LDAP path, and Site identifies the AD site. TCP success confirms reachability, not authorization.
 
-**Screenshot to capture:** `01-02-Domain-Discovery.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Discover domain and controller](../Images/08-Active-Directory/01-02-Domain-Discovery.png) -->
+![Discover domain and controller](../Images/08-Active-Directory/01-02-Domain-Discovery.png)
 
 ## 5. Command Anatomy
 
