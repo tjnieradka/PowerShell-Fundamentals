@@ -39,9 +39,7 @@ Get-Content -LiteralPath $path
 
 **Output interpretation:** A three-line test script is created at a unique temporary path. Display the path and content to verify it.
 
-**Screenshot to capture:** `07-01-Create-A-Small-Test-Script.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Create a small test script](../Images/10-Scripting-and-Automation/07-01-Create-A-Small-Test-Script.png) -->
+![Create a small test script](../Images/10-Scripting-and-Automation/07-01-Create-A-Small-Test-Script.png)
 
 ### 4.2 Set a breakpoint and run
 
@@ -52,9 +50,7 @@ $bp = Set-PSBreakpoint -Script $path -Line 3
 
 **Output interpretation:** At the debugger prompt enter `$free` and `$threshold` separately; expect 18 and 20. Enter `c` to continue; the script returns True.
 
-**Screenshot to capture:** `07-02-Set-A-Breakpoint-And-Run.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Set a breakpoint and run](../Images/10-Scripting-and-Automation/07-02-Set-A-Breakpoint-And-Run.png) -->
+![Set a breakpoint and run](../Images/10-Scripting-and-Automation/07-02-Set-A-Breakpoint-And-Run.png)
 
 ### 4.3 Clean up
 
@@ -65,9 +61,7 @@ Remove-Item -LiteralPath $path
 
 **Output interpretation:** The specific breakpoint and temporary script are removed; successful cleanup normally produces no output.
 
-**Screenshot to capture:** `07-03-Clean-Up.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Clean up](../Images/10-Scripting-and-Automation/07-03-Clean-Up.png) -->
+ ![Clean up](../Images/10-Scripting-and-Automation/07-03-Clean-Up.png)
 
 **Independent practice:** Capture the debugger prompt and variable inspection. Use a unique filename if the example path already exists.
 
