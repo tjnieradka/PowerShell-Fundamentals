@@ -38,9 +38,7 @@ try {
 
 **Output interpretation:** The deliberately nonexistent service produces a warning rather than an unhandled error. The verbose completion message follows.
 
-**Screenshot to capture:** `06-01-Handle-A-Missing-Service.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Handle a missing service](../Images/10-Scripting-and-Automation/06-01-Handle-A-Missing-Service.png) -->
+![Handle a missing service](../Images/10-Scripting-and-Automation/06-01-Handle-A-Missing-Service.png)
 
 ### 4.2 Continue processing after failure
 
@@ -56,9 +54,7 @@ foreach ($name in "WinRM", "NonexistentLabService", "Spooler") {
 
 **Output interpretation:** WinRM and Spooler return service objects if present; the missing service produces a warning and the loop continues.
 
-**Screenshot to capture:** `06-02-Continue-Processing-After-Failure.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Continue processing after failure](../Images/10-Scripting-and-Automation/06-02-Continue-Processing-After-Failure.png) -->
+![Continue processing after failure](../Images/10-Scripting-and-Automation/06-02-Continue-Processing-After-Failure.png)
 
 **Independent practice:** Capture the warning and successful results. Do not silently suppress unexpected errors.
 
