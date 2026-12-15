@@ -35,9 +35,7 @@ Comparison operators return Boolean results for scalar operands. Logical operato
 
 **Output interpretation:** Expected results: True, True, False, True. Default string comparisons are case-insensitive.
 
-**Screenshot to capture:** `03-01-Compare-Values.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Compare values](../Images/10-Scripting-and-Automation/03-01-Compare-Values.png) -->
+![Compare values](../Images/10-Scripting-and-Automation/03-01-Compare-Values.png) 
 
 ### 4.2 Combine conditions
 
@@ -49,9 +47,7 @@ Get-Service | Where-Object {
 
 **Output interpretation:** Only running services whose internal names start with Win are returned. No matches is a valid result.
 
-**Screenshot to capture:** `03-02-Combine-Conditions.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Combine conditions](../Images/10-Scripting-and-Automation/03-02-Combine-Conditions.png) -->
+![Combine conditions](../Images/10-Scripting-and-Automation/03-02-Combine-Conditions.png)
 
 ### 4.3 Calculate disk percentage
 
@@ -62,9 +58,7 @@ $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"
 
 **Output interpretation:** The result is the percentage of C: capacity that is free, rounded to two decimal places. It varies by machine.
 
-**Screenshot to capture:** `03-03-Calculate-Disk-Percentage.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Calculate disk percentage](../Images/10-Scripting-and-Automation/03-03-Calculate-Disk-Percentage.png) -->
+![Calculate disk percentage](../Images/10-Scripting-and-Automation/03-03-Calculate-Disk-Percentage.png)
 
 **Independent practice:** Filter running services and calculate the free percentage of C:.
 
