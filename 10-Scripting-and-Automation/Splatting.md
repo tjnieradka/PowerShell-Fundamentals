@@ -39,9 +39,7 @@ Get-CimInstance -ClassName Win32_LogicalDisk -Filter "DriveType=3" -ErrorAction 
 
 **Output interpretation:** The query returns fixed logical disks with capacity and free space in bytes. The splatted command is equivalent to the explicit named-parameter command.
 
-**Screenshot to capture:** `08-01-Use-Named-Parameters.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Use named parameters](../Images/10-Scripting-and-Automation/08-01-Use-Named-Parameters.png) -->
+![Use named parameters](../Images/10-Scripting-and-Automation/08-01-Use-Named-Parameters.png)
 
 ### 4.2 Reuse and modify parameters
 
@@ -52,9 +50,9 @@ Get-CimInstance @params
 
 **Output interpretation:** Changing Filter restricts the subsequent query to C:. The hash table change does not modify the disk.
 
-**Screenshot to capture:** `08-02-Reuse-And-Modify-Parameters.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Reuse and modify parameters](../Images/10-Scripting-and-Automation/08-02-Reuse-And-Modify-Parameters.png) -->
+
+![Reuse and modify parameters](../Images/10-Scripting-and-Automation/08-02-Reuse-And-Modify-Parameters.png)
 
 **Independent practice:** Compare the splatted command with an equivalent single-line command.
 
