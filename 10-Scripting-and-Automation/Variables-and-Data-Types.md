@@ -37,9 +37,7 @@ $enabled.GetType().FullName
 
 **Output interpretation:** The threshold type is `System.Int32`. The computer name is a string and enabled is a Boolean. Assignment normally produces no output.
 
-**Screenshot to capture:** `01-01-Assign-And-Inspect.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Assign and inspect](../Images/10-Scripting-and-Automation/01-01-Assign-And-Inspect.png) -->
+![Assign and inspect](../Images/10-Scripting-and-Automation/01-01-Assign-And-Inspect.png)
 
 ### 4.2 Expand strings
 
@@ -51,9 +49,7 @@ $enabled.GetType().FullName
 
 **Output interpretation:** The first line expands the computer name; the second prints `$computer` literally; the third displays `Free threshold: 20%`.
 
-**Screenshot to capture:** `01-02-Expand-Strings.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Expand strings](../Images/10-Scripting-and-Automation/01-02-Expand-Strings.png) -->
+![Expand strings](../Images/10-Scripting-and-Automation/01-02-Expand-Strings.png)
 
 **Independent practice:** Create variables for a computer name and disk threshold; inspect their types.
 
