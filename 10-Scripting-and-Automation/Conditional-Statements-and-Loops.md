@@ -38,9 +38,7 @@ if ($freePercent -lt 20) {
 
 **Output interpretation:** At 18 percent the low-space branch runs. Change the value to 25 and rerun to observe the other branch.
 
-**Screenshot to capture:** `04-01-Use-If-And-Else.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Use if and else](../Images/10-Scripting-and-Automation/04-01-Use-If-And-Else.png) -->
+![Use if and else](../Images/10-Scripting-and-Automation/04-01-Use-If-And-Else.png)
 
 ### 4.2 Loop through computers
 
@@ -54,9 +52,7 @@ foreach ($computer in $computers) {
 
 **Output interpretation:** Each computer produces a row with its name and a Boolean ping result. False does not prove the computer is offline.
 
-**Screenshot to capture:** `04-02-Loop-Through-Computers.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Loop through computers](../Images/10-Scripting-and-Automation/04-02-Loop-Through-Computers.png) -->
+![Loop through computers](../Images/10-Scripting-and-Automation/04-02-Loop-Through-Computers.png)
 
 ### 4.3 Use a bounded while loop
 
@@ -70,9 +66,7 @@ while ($attempt -le 3) {
 
 **Output interpretation:** Expect Attempt 1, Attempt 2 and Attempt 3; the loop stops when the counter reaches 4.
 
-**Screenshot to capture:** `04-03-Use-A-Bounded-While-Loop.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Use a bounded while loop](../Images/10-Scripting-and-Automation/04-03-Use-A-Bounded-While-Loop.png) -->
+![Use a bounded while loop](../Images/10-Scripting-and-Automation/04-03-Use-A-Bounded-While-Loop.png)
 
 **Independent practice:** Change the threshold and test both branches; capture the computer connectivity results.
 
