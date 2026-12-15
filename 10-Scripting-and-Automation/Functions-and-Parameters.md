@@ -42,9 +42,7 @@ Get-LabServiceStatus -Name WinRM -Verbose
 
 **Output interpretation:** Verbose output identifies the service being queried; the success stream contains a service object. Status depends on the local machine.
 
-**Screenshot to capture:** `05-01-Define-A-Reusable-Function.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Define a reusable function](../Images/10-Scripting-and-Automation/05-01-Define-A-Reusable-Function.png) -->
+![Define a reusable function](../Images/10-Scripting-and-Automation/05-01-Define-A-Reusable-Function.png)
 
 ### 4.2 Inspect the function
 
@@ -55,9 +53,7 @@ Get-LabServiceStatus -Name Spooler | Select-Object Name, Status
 
 **Output interpretation:** Get-Command displays the accepted syntax; the second command selects the Spooler name and status from the returned object.
 
-**Screenshot to capture:** `05-02-Inspect-The-Function.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect the function](../Images/10-Scripting-and-Automation/05-02-Inspect-The-Function.png) -->
+ ![Inspect the function](../Images/10-Scripting-and-Automation/05-02-Inspect-The-Function.png)
 
 **Independent practice:** Optionally save only the function definition in a new .ps1 file and dot-source it using `. C:\PSLab\Get-LabServiceStatus.ps1` if that is its actual path. Test both service names.
 
