@@ -38,9 +38,7 @@ Get-Content -LiteralPath $jsonPath
 
 **Output interpretation:** JSON contains the computer name and a nested Services array. In Windows PowerShell 5.1 service status enum values may appear as numbers.
 
-**Screenshot to capture:** `03-01-Export-JSON-Inventory.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Export JSON Inventory](../Images/11-Reporting-and-Data-Export/03-01-Export-JSON-Inventory.png) -->
+![Export JSON Inventory](../Images/11-Reporting-and-Data-Export/03-01-Export-JSON-Inventory.png)
 
 ### 4.2 Import JSON Inventory
 
@@ -52,9 +50,8 @@ $imported.Services | Format-Table -AutoSize
 
 **Output interpretation:** The computer name and nested service records are accessible as properties. The imported records are not live service objects.
 
-**Screenshot to capture:** `03-02-Import-JSON-Inventory.png` — show relevant commands and results.
 
-<!-- Add after capture: ![Import JSON Inventory](../Images/11-Reporting-and-Data-Export/03-02-Import-JSON-Inventory.png) -->
+![Import JSON Inventory](../Images/11-Reporting-and-Data-Export/03-02-Import-JSON-Inventory.png)
 
 ### 4.3 Export and Import CLIXML
 
@@ -69,9 +66,7 @@ $restored.Services | Format-Table -AutoSize
 
 **Output interpretation:** The file contains PowerShell serialization markup. Import-Clixml reconstructs the inventory structure; many imported objects are deserialized and lack original methods.
 
-**Screenshot to capture:** `03-03-Export-and-Import-CLIXML.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Export and Import CLIXML](../Images/11-Reporting-and-Data-Export/03-03-Export-and-Import-CLIXML.png) -->
+![Export and Import CLIXML](../Images/11-Reporting-and-Data-Export/03-03-Export-and-Import-CLIXML.png)
 
 ### 4.4 Read Ordinary XML
 
@@ -82,9 +77,7 @@ $xml.inventory.computer
 
 **Output interpretation:** Returns VANCL01-W11 by navigating the XML element hierarchy.
 
-**Screenshot to capture:** `03-04-Read-Ordinary-XML.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Read Ordinary XML](../Images/11-Reporting-and-Data-Export/03-04-Read-Ordinary-XML.png) -->
+![Read Ordinary XML](../Images/11-Reporting-and-Data-Export/03-04-Read-Ordinary-XML.png)
 
 **Independent practice:** Compare the JSON and CLIXML files in a text editor. Inspect the nested Services properties after importing each format.
 
