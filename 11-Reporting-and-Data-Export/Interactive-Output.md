@@ -32,9 +32,9 @@ Get-Service | Select-Object Name, DisplayName, Status |
 
 **Output interpretation:** A graphical grid opens. Filter for Running services or a service name, then sort a column. Close the grid before proceeding.
 
-**Screenshot to capture:** `04-01-Explore-Service-Inventory.png` — show relevant commands and results.
 
-<!-- Add after capture: ![Explore Service Inventory](../Images/11-Reporting-and-Data-Export/04-01-Explore-Service-Inventory.png) -->
+
+![Explore Service Inventory](../Images/11-Reporting-and-Data-Export/04-01-Explore-Service-Inventory.png)
 
 ### 4.2 Return Selected Objects
 
@@ -46,9 +46,9 @@ $selected | Format-Table -AutoSize
 
 **Output interpretation:** Select one or more rows and click OK. The selected records appear in the console. Cancelling may return no objects. No services are changed.
 
-**Screenshot to capture:** `04-02-Return-Selected-Objects.png` — show relevant commands and results.
+![Return Selected Objects](../Images/11-Reporting-and-Data-Export/04-02a-Return-Selected-Objects.png)
 
-<!-- Add after capture: ![Return Selected Objects](../Images/11-Reporting-and-Data-Export/04-02-Return-Selected-Objects.png) -->
+![Return Selected Objects](../Images/11-Reporting-and-Data-Export/04-02b-Return-Selected-Objects.png)
 
 ### 4.3 Use Console Alternative
 
@@ -58,9 +58,7 @@ Get-Service | Sort-Object Status, Name | Format-Table Name, Status -AutoSize
 
 **Output interpretation:** Services appear in a table sorted by status and then name. This works without a graphical grid.
 
-**Screenshot to capture:** `04-03-Use-Console-Alternative.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Use Console Alternative](../Images/11-Reporting-and-Data-Export/04-03-Use-Console-Alternative.png) -->
+![Use Console Alternative](../Images/11-Reporting-and-Data-Export/04-03-Use-Console-Alternative.png)
 
 **Independent practice:** Select two services in the grid and inspect $selected. If desired, export the selected objects to CSV without passing them through Format-Table.
 
