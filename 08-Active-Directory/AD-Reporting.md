@@ -40,7 +40,7 @@ Import-Csv -LiteralPath C:\PSLab\AD-Users.csv | Select-Object -First 5 | Format-
 
 **Screenshot to capture:** `06-01-AD-User-Report.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Summarize and export user inventory](../Images/08-Active-Directory/06-01-AD-User-Report.png) -->
+![Summarize and export user inventory](../Images/08-Active-Directory/06-01-AD-User-Report.png)
 
 ### 4.2 Export computer inventory
 
@@ -55,7 +55,7 @@ Import-Csv -LiteralPath C:\PSLab\AD-Computers.csv | Format-Table -AutoSize
 
 **Screenshot to capture:** `06-02-AD-Computer-Report.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Export computer inventory](../Images/08-Active-Directory/06-02-AD-Computer-Report.png) -->
+![Export computer inventory](../Images/08-Active-Directory/06-02-AD-Computer-Report.png)
 
 ## 5. Command Anatomy
 
