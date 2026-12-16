@@ -35,9 +35,9 @@ Get-Content -LiteralPath $path -TotalCount 5
 
 **Output interpretation:** Export-Csv normally produces no console output. Get-Item confirms the file exists; Get-Content shows the header and first four data rows (if present).
 
-**Screenshot to capture:** `01-01-Export-Service-Inventory.png` — show relevant commands and results.
 
-<!-- Add after capture: ![Export Service Inventory](../Images/11-Reporting-and-Data-Export/01-01-Export-Service-Inventory.png) -->
+
+![Export Service Inventory](../Images/11-Reporting-and-Data-Export/01-01-Export-Service-Inventory.png)
 
 ### 4.2 Import and Filter Services
 
@@ -50,9 +50,9 @@ $services[0].Status.GetType().FullName
 
 **Output interpretation:** Only rows recorded as Running appear in the filtered output. The type inspection returns System.String, assuming at least one row exists.
 
-**Screenshot to capture:** `01-02-Import-and-Filter-Services.png` — show relevant commands and results.
+![Import and Filter Services](../Images/11-Reporting-and-Data-Export/01-02a-Import-and-Filter-Services.png)
 
-<!-- Add after capture: ![Import and Filter Services](../Images/11-Reporting-and-Data-Export/01-02-Import-and-Filter-Services.png) -->
+![Import and Filter Services](../Images/11-Reporting-and-Data-Export/01-02b-Import-and-Filter-Services.png)
 
 ### 4.3 Open CSV Report
 
@@ -62,9 +62,7 @@ Invoke-Item -LiteralPath $path
 
 **Output interpretation:** Opens the associated application, such as Excel. If no suitable association exists, use Notepad or another text editor. Compare column names and values with the imported records.
 
-**Screenshot to capture:** `01-03-Open-CSV-Report.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Open CSV Report](../Images/11-Reporting-and-Data-Export/01-03-Open-CSV-Report.png) -->
+![Open CSV Report](../Images/11-Reporting-and-Data-Export/01-03-Open-CSV-Report.png)
 
 **Independent practice:** Export only stopped services to a different filename and import the result.
 
