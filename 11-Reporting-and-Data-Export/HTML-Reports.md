@@ -40,9 +40,7 @@ Get-Item -LiteralPath $path
 
 **Output interpretation:** The console shows fixed logical disks and their free and total capacity rounded to two decimal places. The file contains HTML markup.
 
-**Screenshot to capture:** `02-01-Generate-Disk-Report.png` — show relevant commands and results.
-
-<!-- Add after capture: ![Generate Disk Report](../Images/11-Reporting-and-Data-Export/02-01-Generate-Disk-Report.png) -->
+![Generate Disk Report](../Images/11-Reporting-and-Data-Export/02-01-Generate-Disk-Report.png)
 
 ### 4.2 View HTML Report
 
@@ -52,9 +50,7 @@ Invoke-Item -LiteralPath $path
 
 **Output interpretation:** The default associated browser or application displays a Disk Inventory heading and a table. Compare the values with $disks from the previous exercise.
 
-**Screenshot to capture:** `02-02-View-HTML-Report.png` — show relevant commands and results.
-
-<!-- Add after capture: ![View HTML Report](../Images/11-Reporting-and-Data-Export/02-02-View-HTML-Report.png) -->
+ ![View HTML Report](../Images/11-Reporting-and-Data-Export/02-02-View-HTML-Report.png)
 
 **Independent practice:** Change the report title and add a calculated percentage of free space (check that Size is greater than zero). Save to a separate filename.
 
