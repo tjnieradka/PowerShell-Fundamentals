@@ -177,7 +177,7 @@ The following is the planned document index. Links will become functional as fil
 - [JSON and XML](11-Reporting-and-Data-Export/JSON-and-XML.md)
 - [Interactive Output](11-Reporting-and-Data-Export/Interactive-Output.md)
 
-### 6.12 12 — Practical Support Scenarios
+### 6.12 12 — Planned Practical Support Scenarios (TBA)
 
 - [Slow Workstation](12-Practical-Support-Scenarios/Slow-Workstation.md)
 - [Application Crash Investigation](12-Practical-Support-Scenarios/Application-Crash-Investigation.md)
@@ -201,7 +201,7 @@ Concise reference material for routine administration and technical interview pr
 - [Windows Administration Cheatsheet](Quick-Reference/Windows-Administration-Cheatsheet.md)
 - [Active Directory Cheatsheet](Quick-Reference/Active-Directory-Cheatsheet.md)
 
-## 8. Planned PowerShell Scripts
+## 8. Planned PowerShell Scripts (TBA)
 
 Reusable scripts will be developed and tested in the lab.
 
