@@ -1,7 +1,5 @@
 # Command Discovery and Help
 
-> Status: Draft — lab exercises pending verification unless explicitly noted.
-
 ## 1. Overview
 
 Find commands and learn their syntax without memorizing every parameter.
@@ -29,9 +27,7 @@ Get-Command *Service* -CommandType Cmdlet
 Get-Command Get-Service -Syntax
 ```
 
-**Output interpretation:** Identify the command and its supported parameter sets.
-
-
+**Output interpretation:** Identify the command and its supported parameter sets
 
 ![Discover a command](../Images/01-PowerShell-Environment/02-01-Command-Discovery.png)
 
@@ -53,7 +49,7 @@ Get-Alias gsv
 
 ## 6. Practical Considerations
 
-Prefer full cmdlet names in documentation and scripts. Update-Help is optional and may require network access or elevation for system modules.
+Full cmdlet names are preferred in documentation and scripts. `Update-Help` is optional and may require network access or elevation for system modules.
 
 ## 7. Key Takeaways
 
