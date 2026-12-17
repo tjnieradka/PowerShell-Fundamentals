@@ -1,7 +1,5 @@
 # Objects Properties and Methods
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect returned objects and retrieve information not shown in default output.
@@ -54,7 +52,6 @@ $process | Get-Member -MemberType Method
 
 **Output interpretation:** Dot notation returns individual values; GetType() returns type information.
 
-
 ![Access properties and call a read-only method](../Images/02-Objects-and-Pipelines/02-03-Object-Methods.png)
 
 ## 5. Command Anatomy
@@ -76,4 +73,5 @@ Inspect objects before choosing properties or methods.
 
 ## 8. References
 
-[get-member](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-member) · [about_objects](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_objects)
+[Get-Member](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-member)  
+[about_Objects](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_objects)
