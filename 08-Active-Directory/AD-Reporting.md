@@ -56,7 +56,7 @@ Import-Csv -LiteralPath C:\PSLab\AD-Computers.csv | Format-Table -AutoSize
 
 **Output interpretation:** Each row represents a computer account, not necessarily an active endpoint. Missing OS or logon data may reflect incomplete directory attributes.
 
-**Screenshot to capture:** `06-02-AD-Computer-Report.png` — show commands and relevant output.
+Special-purpose computer accounts: The AZUREADSSOACC computer account is created in on-premises Active Directory when Microsoft Entra Seamless Single Sign-On is configured. It supports Kerberos-based authentication to Microsoft Entra ID and does not represent a physical or virtual computer. Consequently, attributes such as OperatingSystem and LastLogonDate may be unpopulated. AD computer inventory reports can therefore include special-purpose computer accounts in addition to conventional servers and workstations.
 
 ![Export computer inventory](../Images/08-Active-Directory/06-02-AD-Computer-Report.png)
 
