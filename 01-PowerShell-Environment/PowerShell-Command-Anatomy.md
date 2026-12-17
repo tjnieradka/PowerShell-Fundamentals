@@ -1,7 +1,5 @@
 # PowerShell Command Anatomy
 
-> Status: Draft — lab exercises pending verification unless explicitly noted.
-
 ## 1. Overview
 
 Read and construct commands as structured sentences, then combine them into object pipelines.
@@ -65,7 +63,6 @@ $services | Export-Csv -Path C:\PSLab\Services.csv -NoTypeInformation
 
 **Output interpretation:** Compare display, count and structured CSV output. Open the CSV to verify the columns.
 
-
 ![Reuse objects for different outputs](../Images/01-PowerShell-Environment/05-05-Service-Output.png)
 
 ![Reuse objects for different outputs](../Images/01-PowerShell-Environment/05-06-Service-Output.png)
@@ -89,7 +86,7 @@ $services | Export-Csv -Path C:\PSLab\Services.csv -NoTypeInformation
 
 ## 6. Practical Considerations
 
-Filter at the source when supported. Keep formatting at the end of display pipelines; do not pipe Format-Table into Export-Csv. Not every command accepts pipeline input: consult Get-Help. The language analogy is a learning aid, not a formal grammar.
+Filter at the source when supported. Keep formatting at the end of display pipelines; do not pipe Format-Table into Export-Csv. Not every command accepts pipeline input: consult `Get-Help`. The language analogy is a learning aid, not a formal grammar.
 
 ## 7. Key Takeaways
 
