@@ -1,7 +1,5 @@
 # Filtering Events
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Narrow large event logs to a relevant troubleshooting time window.
@@ -37,8 +35,6 @@ Get-WinEvent -FilterHashtable $filter -MaxEvents 20 |
 
 **Output interpretation:** Review recent critical, error and warning events. This is a capped sample, not a complete incident count.
 
-**Screenshot to capture:** `02-01-Recent-System-Errors.png` — show the command and relevant output.
-
 ![Find recent system errors and warnings](../Images/04-Event-Logs-and-Troubleshooting/02-01-Recent-System-Errors.png)
 
 ### 4.2 Summarize service-related events
@@ -67,7 +63,7 @@ Get-WinEvent -FilterHashtable @{
 
 ## 6. Practical Considerations
 
-If no records match, Get-WinEvent can report a no-matching-events error. Extend the time window or remove a filter; do not generate faults. Investigate access errors separately. Prefer source filtering over retrieving entire logs.
+If no records match, `Get-WinEvent` can report a no-matching-events error. Extend the time window or remove a filter; do not generate faults. Investigate access errors separately. Source filtering is prefered over retrieving entire logs.
 
 ## 7. Key Takeaways
 
