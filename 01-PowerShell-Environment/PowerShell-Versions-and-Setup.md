@@ -1,7 +1,5 @@
 # PowerShell Versions and Setup
 
-> Status: Draft — lab exercises pending verification unless explicitly noted.
-
 ## 1. Overview
 
 Identify the PowerShell environment and prepare a consistent lab workspace.
@@ -63,8 +61,6 @@ winget search --id Microsoft.PowerShell
 
  ![Start PowerShell 7 on VANCL01-W11](../Images/01-PowerShell-Environment/01-04-PowerShell7-Version.png) 
 
- 
-
 ### 4.3 Create a lab workspace
 
 ``` powershell
@@ -85,11 +81,11 @@ Get-Location
 
 ## 6. Practical Considerations
 
-Use 5.1 as the initial baseline; test 7 separately. Do not install software on the Entra sync server solely for this exercise. Do not assume every Windows module works natively in both versions.
+Use 5.1 as the initial baseline; test 7 separately. Do not assume every Windows module works natively in both versions.
 
 ## 7. Key Takeaways
 
-Identify the engine, edition and computer before troubleshooting. Use C: for generated files.
+Identify the engine, edition and computer before troubleshooting. `powershell` command in Windows Terminal starts PowerShell 5.1. `pwsh` starts Powershell 7.x (if installed). Both can be installed alongside each other on one system.
 
 ## 8. References
 
