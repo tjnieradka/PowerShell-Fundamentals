@@ -1,7 +1,5 @@
 # Calculated Properties
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Create readable inventory reports by renaming columns and converting units.
@@ -68,4 +66,5 @@ Calculated properties make raw inventory data useful for reporting.
 
 ## 8. References
 
-[about_calculated_properties](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_calculated_properties) · [select-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/select-object)
+[about_Calculated_Properties](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_calculated_properties)  
+[Select-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/select-object)
