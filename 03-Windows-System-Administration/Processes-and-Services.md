@@ -1,7 +1,5 @@
 # Processes and Services
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Investigate slow applications and Windows services without immediately terminating processes or restarting services.
