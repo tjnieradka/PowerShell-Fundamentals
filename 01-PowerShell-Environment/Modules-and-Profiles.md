@@ -1,7 +1,5 @@
 # Modules and Profiles
 
-> Status: Draft — lab exercises pending verification unless explicitly noted.
-
 ## 1. Overview
 
 Understand how commands are packaged and how startup configuration works.
