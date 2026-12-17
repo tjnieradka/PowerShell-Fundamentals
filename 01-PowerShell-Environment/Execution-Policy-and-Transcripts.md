@@ -1,14 +1,12 @@
 # Execution Policy and Transcripts
 
-> Status: Draft — lab exercises pending verification unless explicitly noted.
-
 ## 1. Overview
 
 Inspect script execution settings and record a reproducible lab session.
 
 ## 2. Key Concepts
 
-Execution policy is a safety feature, not a security boundary. Scope precedence is MachinePolicy, UserPolicy, Process, CurrentUser, LocalMachine. A transcript records session activity and can contain sensitive data.
+Execution policy is a safety feature, not a security boundary. Scope precedence is **MachinePolicy, UserPolicy, Process, CurrentUser, LocalMachine**. A transcript records session activity and can contain sensitive data.
 
 ## 3. Common Commands
 
@@ -45,7 +43,6 @@ Get-Content .\Lab-Transcript.txt -Tail 15
 
 **Output interpretation:** Inspect the recorded command output and transcript end marker. Use a new filename if retaining an earlier session.
 
-
 ![Record a short session](../Images/01-PowerShell-Environment/04-02-Transcript.png)
 
 ## 5. Command Anatomy
@@ -54,7 +51,7 @@ Get-Content .\Lab-Transcript.txt -Tail 15
 
 ## 6. Practical Considerations
 
-Do not change policy merely to run these exercises. If scripts are blocked later, inspect policy and organizational requirements first. Never publish raw transcripts without review.
+Do not change policy just to run exercises. If scripts are blocked later, inspect policy and organizational requirements first. Never publish raw transcripts without review.
 
 ## 7. Key Takeaways
 
