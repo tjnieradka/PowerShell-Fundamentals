@@ -4,9 +4,18 @@
 
 ## 1. Overview
 
-This repository focuses on practical PowerShell skills for Windows 11 support, Active Directory administration, infrastructure troubleshooting, reporting and automation. It builds on PowerShell training completed in May 2025 and extends that material through hands-on lab exercises.
+This repository focuses on practical PowerShell skills for Windows 11 support, Active Directory administration, infrastructure troubleshooting, reporting and automation.
 
-The repository serves both as a technical portfolio and a personal reference for reviewing PowerShell concepts and common administrative tasks. Content progresses from foundational commands to intermediate scripting and automation.
+The project originated from notes, command examples and PowerShell session transcripts collected during PowerShell training completed through Udemy in May 2025. The material was subsequently reorganized and expanded through additional research, hands-on exercises and practical testing in my personal virtual lab environment.
+
+The repository serves two primary purposes:
+
+- **Technical portfolio:** Demonstrating practical familiarity with PowerShell and its application to Windows system administration and infrastructure support.
+- **Personal technical reference:** Maintaining a structured collection of commands, syntax explanations, administrative procedures and troubleshooting techniques for future use.
+
+The documentation includes procedural instructions and practical considerations to support repeatable exercises and serve as reminders when revisiting administrative tasks.
+
+Content progresses from foundational commands to intermediate scripting and automation, with an emphasis on understanding command behaviour, interpreting results and applying PowerShell to practical IT support scenarios.
 
 ## 2. Learning Objectives
 
