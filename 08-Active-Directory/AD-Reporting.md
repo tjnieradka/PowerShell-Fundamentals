@@ -38,9 +38,12 @@ Import-Csv -LiteralPath C:\PSLab\AD-Users.csv | Select-Object -First 5 | Format-
 
 **Output interpretation:** Group counts summarize enabled and disabled accounts. DaysSinceLogon is approximate and stays blank when the timestamp is missing. Import-Csv confirms the report contains usable columns.
 
-**Screenshot to capture:** `06-01-AD-User-Report.png` — show commands and relevant output.
 
-![Summarize and export user inventory](../Images/08-Active-Directory/06-01-AD-User-Report.png)
+![Summarize and export user inventory](../Images/08-Active-Directory/06-01a-AD-User-Report.png)
+
+**Output interpretation:** A synchronization account was filtered to get more details and confirm its purpose.
+
+![Summarize and export user inventory](../Images/08-Active-Directory/06-01b-AD-User-Report.png)
 
 ### 4.2 Export computer inventory
 
