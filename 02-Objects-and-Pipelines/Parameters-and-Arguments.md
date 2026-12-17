@@ -1,7 +1,5 @@
 # Parameters and Arguments
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Use named parameters confidently and discover valid command syntax.
@@ -57,7 +55,7 @@ Get-ChildItem -Path C:\Windows -Filter *.exe -File
 
 ## 6. Practical Considerations
 
-Prefer named parameters in documentation. Quote paths containing spaces. Not all parameters can be combined; local help may be incomplete.
+Named parameters are preferred in documentation. Paths with spaces need to be enclosed in quotes. Not all parameters can be combined; local help may be incomplete.
 
 ## 7. Key Takeaways
 
