@@ -1,7 +1,5 @@
 # Common Event IDs
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Recognize a small set of events relevant to workstation support and security auditing.
@@ -73,7 +71,7 @@ Get-WinEvent -FilterHashtable @{
 
 ## 6. Practical Considerations
 
-If no events match, extend the date range or document the absence. Security messages may reveal account names, SIDs and network details; keep them private. Domain account lockouts are best investigated later in the AD section.
+If no events match, extend the date range or document the absence. Reminder: Security messages may reveal account names, SIDs and network details; keep them private. Domain account lockouts are best investigated later in the AD section.
 
 ## 7. Key Takeaways
 
