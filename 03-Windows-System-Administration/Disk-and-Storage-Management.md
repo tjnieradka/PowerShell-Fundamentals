@@ -1,7 +1,5 @@
 # Disk and Storage Management
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect storage layout and identify low free space.
