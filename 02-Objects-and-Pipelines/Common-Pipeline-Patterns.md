@@ -1,7 +1,5 @@
 # Common Pipeline Patterns
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Combine common commands into reusable troubleshooting and inventory workflows.
@@ -65,7 +63,7 @@ Get-Service -Name Spooler, EventLog | ForEach-Object {$_.Name.ToUpper()}
 
 ## 6. Practical Considerations
 
-These exercises are read-only. Group-Object returns group objects rather than the original services. Use ForEach-Object only when a simpler property selection is insufficient.
+These exercises are read-only. `Group-Object` returns group objects rather than the original services. Use `ForEach-Object` only when a simpler property selection is insufficient.
 
 ## 7. Key Takeaways
 
@@ -73,4 +71,6 @@ Build reusable inventory and summary pipelines from a few common patterns.
 
 ## 8. References
 
-[group-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/group-object) · [measure-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/measure-object) · [foreach-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/foreach-object)
+[Group-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/group-object)  
+[Measure-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/measure-object)  
+[ForEach-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/foreach-object)
