@@ -1,7 +1,5 @@
 # Filtering Sorting and Selecting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Reduce large administrative outputs to relevant records and columns.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; Windows PowerShell 5.1 or PowerShell 7 on Windows.
 
 ## 2. Key Concepts
 
-Where-Object filters rows; Sort-Object orders objects; Select-Object selects properties or limits results. Common comparisons: -eq, -ne, -gt, -lt and -like (wildcards). $_ represents the current pipeline object.
+`Where-Object` filters rows; `Sort-Object` orders objects; `Select-Object` selects properties or limits results. Common comparisons: `-eq`, `-ne`, `-gt`, `-lt` and `-like` (wildcards). `$_` represents the current pipeline object.
 
 ## 3. Common Commands
 
@@ -64,4 +62,6 @@ Filter rows, sort results, then select columns and limit output.
 
 ## 8. References
 
-[where-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/where-object) · [sort-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/sort-object) · [select-object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/select-object)
+[Where-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/where-object)  
+[Sort-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/sort-object)  
+[Select-Object](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/select-object)
