@@ -1,7 +1,5 @@
 # Installed Applications
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Build a practical software inventory for support and asset management.
