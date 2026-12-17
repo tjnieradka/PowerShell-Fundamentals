@@ -32,9 +32,7 @@ Search-ADAccount -PasswordExpired -UsersOnly | Select-Object Name, SamAccountNam
 
 **Output interpretation:** No output means no matching accounts were returned, not a command failure. Disabled accounts cannot authenticate; lockout and password expiration are separate conditions.
 
-**Screenshot to capture:** `04-01-AD-Account-Status.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Search account status](../Images/08-Active-Directory/04-01-AD-Account-Status.png) -->
+![Search account status](../Images/08-Active-Directory/04-01-AD-Account-Status.png)
 
 ### 4.2 Inspect a user and password policy
 
@@ -49,9 +47,7 @@ Get-ADDefaultDomainPasswordPolicy |
 
 **Output interpretation:** A blank expiration date normally indicates no account expiration. LockoutThreshold is the failed-attempt threshold; zero means no lockout threshold. Fine-grained password policies may override the default for a particular user.
 
-**Screenshot to capture:** `04-02-AD-User-and-Password-Policy.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect a user and password policy](../Images/08-Active-Directory/04-02-AD-User-and-Password-Policy.png) -->
+![Inspect a user and password policy](../Images/08-Active-Directory/04-02-AD-User-and-Password-Policy.png)
 
 ## 5. Command Anatomy
 
