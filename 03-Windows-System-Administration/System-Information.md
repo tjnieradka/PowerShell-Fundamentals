@@ -1,7 +1,5 @@
 # System Information
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Collect a concise workstation inventory and establish a baseline before troubleshooting.
@@ -32,7 +30,6 @@ Get-ComputerInfo | Select-Object CsName, WindowsProductName,
 
 **Output interpretation:** Identify the computer, Windows release, build and installed RAM. WindowsProductName may report Windows 10 on some Windows 11 systems; use the build and display version as additional evidence.
 
-
 ![Identify the operating system and hardware](../Images/03-Windows-System-Administration/01-01-System-Inventory.png)
 
 ### 4.2 Check uptime and available memory
@@ -58,7 +55,7 @@ New-TimeSpan -Start $os.LastBootUpTime -End (Get-Date)
 
 ## 6. Practical Considerations
 
-Read-only; repeat on VANEC1-W2022 if useful. Fast Startup can affect interpretation of boot time. Avoid publishing full Get-ComputerInfo output because it may include identifiers.
+Read-only. Fast Startup can affect interpretation of boot time. Reminder: avoid publishing full Get-ComputerInfo output because it may include identifiers.
 
 ## 7. Key Takeaways
 
