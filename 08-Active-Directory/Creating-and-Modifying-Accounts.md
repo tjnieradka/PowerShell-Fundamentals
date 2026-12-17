@@ -42,9 +42,7 @@ Get-ADUser -Identity $user | Select-Object Name, SamAccountName, Enabled
 
 **Output interpretation:** Enabled False confirms the account was created disabled. Verify the OU and account before proceeding. Do not run if synchronization exclusion is uncertain.
 
-**Screenshot to capture:** `05-01-AD-Test-Account-Creation.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Create a disabled practice account](../Images/08-Active-Directory/05-01-AD-Test-Account-Creation.png) -->
+![Create a disabled practice account](../Images/08-Active-Directory/05-01-AD-Test-Account-Creation.png)
 
 ### 4.2 Modify attributes and assign a test group
 
@@ -65,9 +63,7 @@ Get-ADGroupMember -Identity $group | Select-Object Name, ObjectClass
 
 **Output interpretation:** The user attributes and membership should reflect the changes. The group has no privileges assigned by this exercise. The account remains disabled.
 
-**Screenshot to capture:** `05-02-AD-Account-Modification.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Modify attributes and assign a test group](../Images/08-Active-Directory/05-02-AD-Account-Modification.png) -->
+![Modify attributes and assign a test group](../Images/08-Active-Directory/05-02-AD-Account-Modification.png)
 
 ## 5. Command Anatomy
 
@@ -89,6 +85,8 @@ Set-ADAccountPassword -Identity $user -Reset -NewPassword (Read-Host 'Lab passwo
 ```
 
 Do not capture passwords. Keep the account disabled. After reporting, optionally clean up only the objects created in this exercise, reviewing the preview first:
+
+![Update user password](../Images/08-Active-Directory/05-03-AD-Account-New-Password.png)
 
 ```powershell
 Remove-ADGroup -Identity $group -WhatIf
