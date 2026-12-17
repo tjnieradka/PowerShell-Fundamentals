@@ -85,7 +85,7 @@ PowerShell-Fundamentals/
 
 ## 6. Linked Documents
 
-The following is the planned document index. Links will become functional as files are created.
+The following is the planned document index. Most of the links are functional; however, sections labelled as **TBA** will be available in the future.
 
 ### 6.1 01 — PowerShell Environment
 
@@ -218,7 +218,7 @@ Reusable scripts will be developed and tested in the lab.
 
 ## 9. Supporting Files
 
-- `Sample-Data/` — fictitious CSV inputs and sanitized example reports.
+- `Sample-Data/` — fictitious CSV inputs and sanitized example reports (TBA).
 - `Images/` — original screenshots and diagrams organized by topic.
 
 ## 10. Development Roadmap
