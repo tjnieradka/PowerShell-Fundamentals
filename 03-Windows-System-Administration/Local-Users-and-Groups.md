@@ -1,7 +1,5 @@
 # Local Users and Groups
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect local accounts and privileged group membership on the Windows 11 client.
@@ -38,7 +36,6 @@ Get-LocalGroup | Select-Object Name, Description
 - Local accounts and domain accounts are separate security principals.
 - The built-in local Administrator account can be disabled while authorized domain accounts retain administrative access to the workstation.
 
-
 ![Review local accounts and groups](../Images/03-Windows-System-Administration/05-01-Local-Accounts.png)
 
 ### 4.2 Inspect local administrator membership
@@ -69,7 +66,7 @@ Get-LocalGroupMember -SID 'S-1-5-32-544' |
 
 ## 6. Practical Considerations
 
-Run on VANCL01-W11 using elevated 64-bit Windows PowerShell. The LocalAccounts module is unavailable in 32-bit PowerShell on 64-bit Windows. Do not run local account exercises on the domain controller. No accounts or memberships are modified. Redact real account names before publishing.
+Run on VANCL01-W11 using elevated 64-bit Windows PowerShell. The LocalAccounts module is unavailable in 32-bit PowerShell on 64-bit Windows. Do not run local account exercises on the domain controller. No accounts or memberships are modified. 
 
 ## 7. Key Takeaways
 
