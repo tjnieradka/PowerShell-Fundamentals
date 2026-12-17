@@ -33,9 +33,7 @@ Get-ADGroupMember -Identity 'Domain Admins' |
 
 **Output interpretation:** GroupCategory distinguishes security and distribution groups. ObjectClass identifies users, computers or groups. Direct members may include nested groups.
 
-**Screenshot to capture:** `03-01-AD-Groups-and-Direct-Members.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Inspect groups and direct members](../Images/08-Active-Directory/03-01-AD-Groups-and-Direct-Members.png) -->
+![Inspect groups and direct members](../Images/08-Active-Directory/03-01-AD-Groups-and-Direct-Members.png)
 
 ### 4.2 Compare recursive membership and user groups
 
@@ -48,9 +46,7 @@ Get-ADPrincipalGroupMembership -Identity johnsmith |
 
 **Output interpretation:** Recursive enumeration expands nested groups to leaf members; it does not show nesting paths. User group enumeration is not a complete effective-access calculation. Identical direct and recursive results are normal if no nested groups exist.
 
-**Screenshot to capture:** `03-02-AD-Recursive-Membership.png` — show commands and relevant output.
-
-<!-- Add after capture: ![Compare recursive membership and user groups](../Images/08-Active-Directory/03-02-AD-Recursive-Membership.png) -->
+![Compare recursive membership and user groups](../Images/08-Active-Directory/03-02-AD-Recursive-Membership.png)
 
 ## 5. Command Anatomy
 
