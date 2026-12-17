@@ -33,9 +33,8 @@ Get-ADUser -Identity johnsmith -Properties Department, LastLogonDate |
 
 **Output interpretation:** SamAccountName is the legacy logon name. Department may be blank. LastLogonDate is an approximate replicated logon timestamp, not an exact audit record. If johnsmith is absent, choose an existing test user.
 
-**Screenshot to capture:** `02-01-AD-User-Queries.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Inspect users and a specific account](../Images/08-Active-Directory/02-01-AD-User-Queries.png) -->
+![Inspect users and a specific account](../Images/08-Active-Directory/02-01-AD-User-Queries.png)
 
 ### 4.2 Inspect computers and OU scope
 
@@ -46,10 +45,10 @@ Get-ADOrganizationalUnit -Filter * | Select-Object Name, DistinguishedName
 ```
 
 **Output interpretation:** Computer Enabled indicates account status, not whether the machine is online. OU distinguished names can be used as SearchBase in later queries.
+The output lists organizational units and their distinguished names (DNs), illustrating the hierarchical structure of Active Directory. The `Entra Sync` OU contains nested organizational units for users, groups and computers. The OU structure was created to support hybrid identity testing and administrative exercises in a personal lab environment rather than to represent a production enterprise design.
 
-**Screenshot to capture:** `02-02-AD-Computer-and-OU-Queries.png` — show commands and relevant output.
 
-<!-- Add after capture: ![Inspect computers and OU scope](../Images/08-Active-Directory/02-02-AD-Computer-and-OU-Queries.png) -->
+![Inspect computers and OU scope](../Images/08-Active-Directory/02-02-AD-Computer-and-OU-Queries.png)
 
 ## 5. Command Anatomy
 
