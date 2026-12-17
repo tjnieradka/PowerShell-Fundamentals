@@ -1,7 +1,5 @@
 # Windows Updates
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Review installed hotfixes and recent Windows Update activity when investigating patch-related problems.
@@ -30,7 +28,6 @@ Get-HotFix | Sort-Object InstalledOn -Descending |
 ```
 
 **Output interpretation:** Review KB identifiers and installation dates. Missing or blank dates are possible. Compare with Settings > Windows Update > Update history.
-
 
 ![Review recently installed hotfixes](../Images/03-Windows-System-Administration/04-01-Installed-Hotfixes.png)
 
@@ -70,7 +67,7 @@ Get-WindowsUpdateLog -LogPath C:\PSLab\WindowsUpdate.log
 
 ## 6. Practical Considerations
 
-No updates are installed or removed by these exercises. Review logs for personal information before sharing. Use Windows PowerShell 5.1 for Windows-specific modules if unavailable in PowerShell 7.
+No updates are installed or removed by these exercises. Use Windows PowerShell 5.1 for Windows-specific modules if unavailable in PowerShell 7.
 
 ## 7. Key Takeaways
 
