@@ -1,7 +1,5 @@
 # Remote Connection Troubleshooting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Diagnose remote connection failures systematically from DNS through authentication and logs.
@@ -50,8 +48,6 @@ Get-NetFirewallRule -Name "WINRM*" | Select-Object Name, Enabled, Profile
 ```
 
 **Output interpretation:** Check WinRM status, listener transport and port, and enabled firewall rules. A matching enabled rule must also apply to the active network profile and traffic scope.
-
-**Screenshot to capture:** `04-02-Target-WinRM-Checks.png` — show commands and relevant output.
 
 <!-- Add after capture: ![Inspect the target locally](../Images/09-Remote-Administration/04-02-Target-WinRM-Checks.png) -->
 
@@ -109,7 +105,7 @@ Get-WinEvent -LogName Microsoft-Windows-WinRM/Operational -MaxEvents 10
 
 ## 6. Practical Considerations
 
-Use hostnames for normal Kerberos authentication. Document a genuine failed connection if available; otherwise record the successful baseline. Do not deliberately break trust, weaken firewall rules or use -Repair merely to produce evidence. Review logs and screenshots for sensitive identifiers.
+Use hostnames for normal Kerberos authentication. Do not deliberately break trust, weaken firewall rules or use -Repair just to produce evidence. Reminder: review logs and screenshots for sensitive identifiers.
 
 ## 7. Key Takeaways
 
