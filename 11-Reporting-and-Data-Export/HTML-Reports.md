@@ -1,7 +1,5 @@
 # HTML Reports
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Generate a browser-readable disk inventory report from CIM objects.
@@ -52,8 +50,6 @@ Invoke-Item -LiteralPath $path
 
  ![View HTML Report](../Images/11-Reporting-and-Data-Export/02-02-View-HTML-Report.png)
 
-**Independent practice:** Change the report title and add a calculated percentage of free space (check that Size is greater than zero). Save to a separate filename.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -67,11 +63,11 @@ Invoke-Item -LiteralPath $path
 
 ## 6. Practical Considerations
 
-PowerShell 1GB equals 1,073,741,824 bytes (one GiB); the report uses GiB labels for accuracy. Set-Content replaces existing content. HTML reports are static snapshots. Use trusted markup for PreContent and review inventory before sharing.
+PowerShell 1GB equals 1,073,741,824 bytes (one GiB); the report uses GiB labels for accuracy. `Set-Content` replaces existing content. HTML reports are static snapshots. 
 
 ## 7. Key Takeaways
 
-- ConvertTo-Html creates markup; Set-Content saves it.
+- `ConvertTo-Html` creates markup; `Set-Content` saves it.
 - Calculated properties make reports easier to interpret.
 
 ## 8. References
