@@ -10,6 +10,15 @@ Lab: VANCL01-W11; Windows PowerShell 5.1 from `C:\PSLab` (if available). Run loc
 
 JSON supports nested objects and arrays and is common in APIs. CLIXML is PowerShell-specific serialization that retains more type information than CSV. Ordinary XML uses elements and attributes and is distinct from CLIXML.
 
+**Comparison of data formats**
+
+| Format | Primary purpose | Typical use cases |
+|---|---|---|
+| JSON | Data exchange between applications and platforms |	REST APIs, cloud services, automation, inventory systems |
+| CLIXML | PowerShell object serialization and storage | Saving administrative results, preserving object properties and data types, offline analysis |
+| XML |	Structured data exchange and configuration | Enterprise applications, configuration files, legacy systems, application integrations |
+| CSV |	Tabular data exchange and reporting	| Excel, inventory spreadsheets, audit reports, database imports |
+
 ## 3. Common Commands
 
 | Component | Purpose |
