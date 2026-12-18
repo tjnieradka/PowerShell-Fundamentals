@@ -1,7 +1,5 @@
 # DNS Troubleshooting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Investigate name resolution and revisit the DNS registration warning (event 8015) from section 04.
@@ -33,6 +31,7 @@ Resolve-DnsName -Name '_ldap._tcp.dc._msdcs.tntechdemo01.com' -Type SRV -Server 
 **Output interpretation:** Compare the default lookup with the explicit AD DNS server. SRV results should identify domain controllers and service ports. The previous warning listed 192.168.10.1; verify current settings rather than assuming they are unchanged. Successful resolution does not prove dynamic registration works.
 
 ![Compare configured DNS with direct AD DNS queries](../Images/05-Network-Administration/03-01-AD-DNS-Resolution.png)
+
 ### 4.2 Inspect DNS cache and recent registration warnings
 
 ```powershell
@@ -58,7 +57,7 @@ Get-WinEvent -FilterHashtable @{
 
 ## 6. Practical Considerations
 
-Verify that the domain controller is running. Domain clients normally use AD-aware DNS. Do not change DNS configuration solely because of an old event. Optional remediation after diagnosis: `Clear-DnsClientCache` clears local cached records; `ipconfig /registerdns` requests dynamic registration and may update DNS records. Neither is required here.
+Verify that the domain controller is running. Domain clients normally use AD-aware DNS. Do not change DNS configuration solely because of an old event. Optional remediation after diagnosis: `Clear-DnsClientCache` clears local cached records; `ipconfig /registerdns` requests dynamic registration and may update DNS records.
 
 ## 7. Key Takeaways
 
