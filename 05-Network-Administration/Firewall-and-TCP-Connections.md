@@ -1,7 +1,5 @@
 # Firewall and TCP Connections
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect Windows Firewall configuration and identify processes associated with TCP endpoints.
@@ -64,7 +62,7 @@ Get-NetTCPConnection -State Established |
 
 ## 6. Practical Considerations
 
-Read-only inspection; do not disable the firewall or add rules. For a specific rule, pipe it to Get-NetFirewallPortFilter to inspect protocol and ports. Rule scope, application, profile and precedence also matter. Review remote addresses and process names before publishing screenshots.
+Read-only inspection in these exercises; the firewall is not disabled or modified by adding rules. For a specific rule, pipe it to `Get-NetFirewallPortFilter` to inspect protocol and ports. Rule scope, application, profile and precedence also matter. 
 
 ## 7. Key Takeaways
 
