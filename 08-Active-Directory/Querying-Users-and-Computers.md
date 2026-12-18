@@ -1,7 +1,5 @@
 # Querying Users and Computers
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Retrieve targeted directory inventory.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; 64-bit Windows PowerShell 5.1 from `C:\PSLab`. Use an authoriz
 
 ## 2. Key Concepts
 
-AD cmdlets return objects with a default property set. Request additional attributes with -Properties. Filter at the server where possible; use SearchBase to limit scope.
+AD cmdlets return objects with a default property set. Request additional attributes with `-Properties`. Filter at the server where possible; use SearchBase to limit scope.
 
 ## 3. Common Commands
 
@@ -33,7 +31,6 @@ Get-ADUser -Identity johnsmith -Properties Department, LastLogonDate |
 
 **Output interpretation:** SamAccountName is the legacy logon name. Department may be blank. LastLogonDate is an approximate replicated logon timestamp, not an exact audit record. If johnsmith is absent, choose an existing test user.
 
-
 ![Inspect users and a specific account](../Images/08-Active-Directory/02-01-AD-User-Queries.png)
 
 ### 4.2 Inspect computers and OU scope
@@ -46,7 +43,6 @@ Get-ADOrganizationalUnit -Filter * | Select-Object Name, DistinguishedName
 
 **Output interpretation:** Computer Enabled indicates account status, not whether the machine is online. OU distinguished names can be used as SearchBase in later queries.
 The output lists organizational units and their distinguished names (DNs), illustrating the hierarchical structure of Active Directory. The `Entra Sync` OU contains nested organizational units for users, groups and computers. The OU structure was created to support hybrid identity testing and administrative exercises in a personal lab environment rather than to represent a production enterprise design.
-
 
 ![Inspect computers and OU scope](../Images/08-Active-Directory/02-02-AD-Computer-and-OU-Queries.png)
 
@@ -61,7 +57,7 @@ The output lists organizational units and their distinguished names (DNs), illus
 
 ## 6. Practical Considerations
 
-For a scoped query, set `$ou` to an actual OU distinguished name from the output, then run `Get-ADUser -Filter * -SearchBase $ou`. Do not assume missing attributes indicate a fault.
+For a scoped query, set `$ou` to an actual OU distinguished name from the output, then run `Get-ADUser -Filter * -SearchBase $ou`.
 
 ## 7. Key Takeaways
 
