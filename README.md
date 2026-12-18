@@ -11,7 +11,7 @@ The project originated from notes, command examples and PowerShell session trans
 The repository serves two primary purposes:
 
 - **Technical portfolio:** Demonstrating practical familiarity with PowerShell and its application to Windows system administration and infrastructure support.
-- **Personal technical reference:** Maintaining a structured collection of commands, syntax explanations, administrative procedures and troubleshooting techniques for future use (i.e., documentation contains directions for myself if I were to use it in the future).
+- **Personal technical reference:** Maintaining a structured collection of commands, syntax explanations, administrative procedures and troubleshooting techniques for future use (i.e., documentation contains directions for myself if I were to revisit it in the future).
 
 The documentation includes procedural instructions and practical considerations to support repeatable exercises and serve as reminders when revisiting administrative tasks.
 
