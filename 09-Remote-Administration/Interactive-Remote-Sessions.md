@@ -1,7 +1,5 @@
 # Interactive Remote Sessions
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Use an interactive remote shell to inspect a server and practise reusable sessions.
@@ -77,7 +75,7 @@ Remove-PSSession -Session $s
 
 ## 6. Practical Considerations
 
-Use authorized domain credentials and hostnames. If connection fails, use Remote-Connection-Troubleshooting.md. Close sessions when finished; do not perform configuration changes in the remote shell for this exercise.
+If connection fails, use Remote-Connection-Troubleshooting.md. Close sessions when finished.
 
 ## 7. Key Takeaways
 
