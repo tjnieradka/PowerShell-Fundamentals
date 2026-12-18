@@ -1,7 +1,5 @@
 # WMI and CIM Fundamentals
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Retrieve management information from Windows without changing configuration.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; use 64-bit Windows PowerShell 5.1 from `C:\PSLab`.
 
 ## 2. Key Concepts
 
-CIM (Common Information Model) defines a standard model for management data. WMI (Windows Management Instrumentation) is Windows infrastructure implementing management classes and providers. A namespace organizes classes; a class describes properties and methods; an instance represents a managed resource. The default namespace for Get-CimInstance is root/cimv2. Local CIM queries normally use local WMI infrastructure; remote CIM sessions use WS-Man by default. Get-WmiObject uses legacy WMI/DCOM for remote access and is not available in PowerShell 7.
+CIM (Common Information Model) defines a standard model for management data. WMI (Windows Management Instrumentation) is Windows infrastructure implementing management classes and providers. A namespace organizes classes; a class describes properties and methods; an instance represents a managed resource. The default namespace for `Get-CimInstance` is root/cimv2. Local CIM queries normally use local WMI infrastructure; remote CIM sessions use WS-Man by default. `Get-WmiObject` uses legacy WMI/DCOM for remote access and is not available in PowerShell 7.
 
 ## 3. Common Commands
 
