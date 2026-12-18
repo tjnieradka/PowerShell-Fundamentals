@@ -1,7 +1,5 @@
 # CIM Sessions
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Reuse a remote management connection to collect server information.
@@ -86,13 +84,12 @@ The results confirm that the Windows 11 client can successfully retrieve operati
 
 ## 6. Practical Considerations
 
-Run the second exercise only if the first succeeds. Use your authorized domain account. Do not enable WinRM, change TrustedHosts, disable firewalls or modify the Entra server for this exercise. If remote access is unavailable, document the limitation. After successful session creation, clean up:
+Do not enable WinRM, change TrustedHosts, disable firewalls or modify the Entra server for this exercise. After successful session creation, clean up:
 
 ```powershell
 Remove-CimSession -CimSession $session
 Get-CimSession
 ```
-
 No output from Get-CimSession is normal if no other sessions exist.
 
 ## 7. Key Takeaways
