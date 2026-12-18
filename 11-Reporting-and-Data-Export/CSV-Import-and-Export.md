@@ -1,7 +1,5 @@
 # CSV Import and Export
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Export Windows service inventory to CSV for spreadsheet analysis and import it for further filtering.
@@ -35,8 +33,6 @@ Get-Content -LiteralPath $path -TotalCount 5
 
 **Output interpretation:** Export-Csv normally produces no console output. Get-Item confirms the file exists; Get-Content shows the header and first four data rows (if present).
 
-
-
 ![Export Service Inventory](../Images/11-Reporting-and-Data-Export/01-01-Export-Service-Inventory.png)
 
 ### 4.2 Import and Filter Services
@@ -64,8 +60,6 @@ Invoke-Item -LiteralPath $path
 
 ![Open CSV Report](../Images/11-Reporting-and-Data-Export/01-03-Open-CSV-Report.png)
 
-**Independent practice:** Export only stopped services to a different filename and import the result.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -78,7 +72,7 @@ Invoke-Item -LiteralPath $path
 
 ## 6. Practical Considerations
 
-The example replaces an existing file of the same name; choose another filename if needed. Close Excel before overwriting an open CSV. Do not pipe Format-Table into Export-Csv. CSV captures a snapshot, not live service state. Review exported data before publishing.
+Close Excel before overwriting an open CSV. Do not pipe `Format-Table` into `Export-Csv`. CSV captures a snapshot, not live service state.
 
 ## 7. Key Takeaways
 
