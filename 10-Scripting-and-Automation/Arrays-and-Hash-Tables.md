@@ -1,7 +1,5 @@
 # Arrays and Hash Tables
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Arrays hold ordered collections. Hash tables store key-value pairs.
@@ -35,8 +33,6 @@ $computers -contains "VANCL01-W11"
 
 **Output interpretation:** Expect `VANCL01-W11`, `2` and `True` in that order.
 
-
-
 ![Work with arrays](../Images/10-Scripting-and-Automation/02-01-Work-With-Arrays.png)
 
 ### 4.2 Use a hash table
@@ -60,8 +56,6 @@ $config.GetEnumerator()
 
 **Output interpretation:** The object displays the local computer name and the literal status Checked; it does not perform a health check.
 
-
-
 ![Build a reporting object](../Images/10-Scripting-and-Automation/02-03-Build-A-Reporting-Object.png)
 
 **Independent practice:** Create a two-computer array and a custom inventory object.
@@ -76,7 +70,7 @@ $config.GetEnumerator()
 
 ## 6. Practical Considerations
 
-Use arrays for lists of targets, hash tables for settings and custom objects for report rows. Review screenshots before publishing.
+Use arrays for lists of targets, hash tables for settings and custom objects for report rows.
 
 ## 7. Key Takeaways
 
