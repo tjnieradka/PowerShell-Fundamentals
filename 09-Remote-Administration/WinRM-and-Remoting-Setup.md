@@ -1,7 +1,5 @@
 # WinRM and Remoting Setup
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect and verify Windows PowerShell remoting before making configuration changes.
@@ -75,7 +73,7 @@ Test-NetConnection VANEC1-W2022 -Port 5985
 
 ## 6. Practical Considerations
 
-Your existing CIM session may already indicate working WinRM; verify PowerShell endpoints separately. Do not disable the firewall, set broad TrustedHosts entries or enable remoting on the DC solely for this exercise. Use section 4.3 even if 4.2 is skipped.
+Your existing CIM session may already indicate working WinRM; verify PowerShell endpoints separately. 
 
 ## 7. Key Takeaways
 
