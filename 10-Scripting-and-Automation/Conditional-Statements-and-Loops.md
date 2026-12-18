@@ -1,7 +1,5 @@
 # Conditional Statements and Loops
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Conditions select a code path; loops repeat operations over collections or while a condition holds.
@@ -81,11 +79,11 @@ while ($attempt -le 3) {
 
 ## 6. Practical Considerations
 
-Use bounded loops and test both branches. The 20 percent threshold is illustrative, not an operational standard. Review screenshots before publishing.
+Use bounded loops and test both branches. The 20 percent threshold is illustrative, not an operational standard.
 
 ## 7. Key Takeaways
 
-Conditions choose a branch; loops repeat operations. The foreach statement iterates a collection, whereas ForEach-Object processes pipeline input.
+Conditions choose a branch; loops repeat operations. The `foreach` statement iterates a collection, whereas `ForEach-Object` processes pipeline input.
 
 ## 8. References
 
