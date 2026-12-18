@@ -1,7 +1,5 @@
 # Connectivity and Port Testing
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Distinguish basic reachability from access to a particular TCP service.
