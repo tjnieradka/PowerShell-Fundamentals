@@ -1,7 +1,5 @@
 # Creating and Modifying Accounts
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Practise controlled account provisioning and modification.
