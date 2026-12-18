@@ -1,7 +1,5 @@
 # Network Shares
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect SMB shares and client connections and understand how to access a network resource.
@@ -77,7 +75,7 @@ Get-ChildItem -Path LabShare:\ | Select-Object -First 5 Name
 Remove-PSDrive -Name LabShare
 ```
 
-This temporary PowerShell mapping does not use -Persist. Do not run removal if creation failed or the name was already in use. Do not modify NETLOGON contents, enable SMB1 or embed credentials. Review share paths and account names before publishing.
+This temporary PowerShell mapping does not use -Persist. Do not run removal if creation failed or the name was already in use. Do not modify NETLOGON contents, enable SMB1 or embed credentials. 
 
 ## 7. Key Takeaways
 
