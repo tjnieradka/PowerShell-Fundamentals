@@ -1,7 +1,5 @@
 # Account Troubleshooting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Identify common causes of account access problems.
@@ -60,7 +58,7 @@ Get-ADDefaultDomainPasswordPolicy |
 
 ## 6. Practical Considerations
 
-Do not deliberately generate failed logons. In authorized support work, Unlock-ADAccount unlocks an account and Set-ADAccountPassword -Reset resets a password; verify identity and authorization first. Practise password resets only on the dedicated account in the next document. For inactivity, use `Search-ADAccount -AccountInactive -UsersOnly -TimeSpan (New-TimeSpan -Days 90)`; treat results as candidates for review, not proof of abandonment.
+In authorized support work, `Unlock-ADAccount` unlocks an account and `Set-ADAccountPassword -Reset` resets a password; verify identity and authorization first. For inactivity, use `Search-ADAccount -AccountInactive -UsersOnly -TimeSpan (New-TimeSpan -Days 90)`.
 
 ## 7. Key Takeaways
 
