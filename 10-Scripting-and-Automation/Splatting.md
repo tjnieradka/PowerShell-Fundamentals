@@ -1,7 +1,5 @@
 # Splatting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Splatting passes a collection of parameters to a command, improving readability and reuse.
@@ -50,11 +48,8 @@ Get-CimInstance @params
 
 **Output interpretation:** Changing Filter restricts the subsequent query to C:. The hash table change does not modify the disk.
 
-
-
 ![Reuse and modify parameters](../Images/10-Scripting-and-Automation/08-02-Reuse-And-Modify-Parameters.png)
 
-**Independent practice:** Compare the splatted command with an equivalent single-line command.
 
 ## 5. Command Anatomy
 
@@ -66,7 +61,7 @@ Get-CimInstance @params
 
 ## 6. Practical Considerations
 
-Keys must match supported parameter names. Avoid supplying the same parameter explicitly and through splatting in Windows PowerShell 5.1. Review screenshots before publishing.
+Keys must match supported parameter names. Avoid supplying the same parameter explicitly and through splatting in Windows PowerShell 5.1.
 
 ## 7. Key Takeaways
 
