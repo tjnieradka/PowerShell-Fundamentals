@@ -1,7 +1,5 @@
 # JSON and XML
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Export structured inventory to JSON and PowerShell CLIXML, and inspect ordinary XML.
@@ -79,8 +77,6 @@ $xml.inventory.computer
 
 ![Read Ordinary XML](../Images/11-Reporting-and-Data-Export/03-04-Read-Ordinary-XML.png)
 
-**Independent practice:** Compare the JSON and CLIXML files in a text editor. Inspect the nested Services properties after importing each format.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -93,7 +89,7 @@ $xml.inventory.computer
 
 ## 6. Practical Considerations
 
-The example filenames may be overwritten. JSON does not preserve original PowerShell types and methods; CLIXML does not recreate all live objects either. For readable JSON service status, optionally convert Status to a string using a calculated property before export. Do not publish credentials or sensitive inventory.
+The example filenames may be overwritten. JSON does not preserve original PowerShell types and methods; CLIXML does not recreate all live objects either. For readable JSON service status, optionally convert Status to a string using a calculated property before export. Reminder: do not publish credentials or sensitive inventory.
 
 ## 7. Key Takeaways
 
