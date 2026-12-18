@@ -1,7 +1,5 @@
 # Debugging Scripts
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Debugging helps inspect execution flow and variable values without guessing.
@@ -75,7 +73,7 @@ Remove-Item -LiteralPath $path
 
 ## 6. Practical Considerations
 
-Run in the same local session. Follow the existing execution policy; do not bypass it to run the exercise. Remove only the generated file and breakpoint. Review screenshots before publishing.
+Run in the same local session. Follow the existing execution policy; do not bypass it to run the exercise. Remove only the generated file and breakpoint. 
 
 ## 7. Key Takeaways
 
