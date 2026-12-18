@@ -1,7 +1,5 @@
 # Windows Event Logs
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Discover event channels and inspect recent events during workstation troubleshooting.
@@ -69,7 +67,7 @@ The detailed event query returned DNS Client Event ID 8015, indicating that the 
 
 ## 6. Practical Considerations
 
-Do not clear logs or change retention settings. Security events may contain account names and addresses. Review screenshots before publishing.
+Do not clear logs or change retention settings. Reminder: security events may contain account names and addresses.
 
 ## 7. Key Takeaways
 
