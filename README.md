@@ -1,6 +1,6 @@
 # PowerShell Fundamentals
 
-> **Project status:** Work in progress. This README is a tentative roadmap. Linked documents and scripts are planned and may not yet exist. Exercises will be documented and validated incrementally.
+**Project status:** The core PowerShell reference documentation and lab exercises are available. Additional practical support scenarios, reusable scripts and documentation refinements will be added incrementally.
 
 ## 1. Overview
 
@@ -179,15 +179,15 @@ The following is the planned document index. Most of the links are functional; h
 
 ### 6.12 12 — Planned Practical Support Scenarios (TBA)
 
-- [Slow Workstation](12-Practical-Support-Scenarios/Slow-Workstation.md)
-- [Application Crash Investigation](12-Practical-Support-Scenarios/Application-Crash-Investigation.md)
-- [Network Connectivity Issues](12-Practical-Support-Scenarios/Network-Connectivity-Issues.md)
-- [Print Spooler Troubleshooting](12-Practical-Support-Scenarios/Print-Spooler-Troubleshooting.md)
-- [AD Account Lockout](12-Practical-Support-Scenarios/AD-Account-Lockout.md)
-- [Remote Management Failure](12-Practical-Support-Scenarios/Remote-Management-Failure.md)
-- [Low Disk Space](12-Practical-Support-Scenarios/Low-Disk-Space.md)
-- [Workstation Inventory](12-Practical-Support-Scenarios/Workstation-Inventory.md)
-- [AD Account Audit](12-Practical-Support-Scenarios/AD-Account-Audit.md)
+- Slow Workstation <!-- [Slow Workstation]:(12-Practical-Support-Scenarios/Slow-Workstation.md) -->
+- Application Crash Investigation <!-- [Application Crash Investigation](12-Practical-Support-Scenarios/Application-Crash-Investigation.md) -->
+- Network Connectivity Issues <!-- [Network Connectivity Issues](12-Practical-Support-Scenarios/Network-Connectivity-Issues.md) -->
+- Print Spooler Troubleshooting <!-- [Print Spooler Troubleshooting](12-Practical-Support-Scenarios/Print-Spooler-Troubleshooting.md)-->
+- AD Account Lockout <!-- [AD Account Lockout](12-Practical-Support-Scenarios/AD-Account-Lockout.md)-->
+- Remote Management Failure <!-- [Remote Management Failure](12-Practical-Support-Scenarios/Remote-Management-Failure.md)-->
+- Low Disk Space <!-- [Low Disk Space](12-Practical-Support-Scenarios/Low-Disk-Space.md)-->
+- Workstation Inventory <!--[Workstation Inventory](12-Practical-Support-Scenarios/Workstation-Inventory.md)-->
+- AD Account Audit <!--[AD Account Audit](12-Practical-Support-Scenarios/AD-Account-Audit.md)-->
 
 ## 7. Quick Reference
 
@@ -207,14 +207,14 @@ Reusable scripts will be developed and tested in the lab.
 
 | Script | Purpose |
 | --- | --- |
-| [Get-WorkstationInventory.ps1](Scripts/Get-WorkstationInventory.ps1) | Collect workstation hardware and OS inventory. |
-| [Get-DiskSpaceReport.ps1](Scripts/Get-DiskSpaceReport.ps1) | Report disk capacity and configurable free-space thresholds. |
-| [Get-RecentSystemErrors.ps1](Scripts/Get-RecentSystemErrors.ps1) | Retrieve and summarize recent event log errors. |
-| [Test-NetworkEndpoints.ps1](Scripts/Test-NetworkEndpoints.ps1) | Test network endpoints and TCP ports from CSV input. |
-| [Get-WorkstationHealth.ps1](Scripts/Get-WorkstationHealth.ps1) | Combine selected workstation health indicators. |
-| [Get-ADAccountReport.ps1](Scripts/Get-ADAccountReport.ps1) | Report AD account status and inactivity. |
-| [New-ADUsersFromCSV.ps1](Scripts/New-ADUsersFromCSV.ps1) | Provision test AD users from validated CSV input. |
-| [Get-RemoteComputerInventory.ps1](Scripts/Get-RemoteComputerInventory.ps1) | Collect inventory from multiple remote computers. |
+| Get-WorkstationInventory.ps1 <!-- [Get-WorkstationInventory.ps1](Scripts/Get-WorkstationInventory.ps1) --> | Collect workstation hardware and OS inventory. |
+| Get-DiskSpaceReport.ps1 <!-- [Get-DiskSpaceReport.ps1](Scripts/Get-DiskSpaceReport.ps1) --> | Report disk capacity and configurable free-space thresholds. |
+| Get-RecentSystemErrors.ps1 <!-- [Get-RecentSystemErrors.ps1](Scripts/Get-RecentSystemErrors.ps1) --> | Retrieve and summarize recent event log errors. |
+| Test-NetworkEndpoints.ps1 <!-- [Test-NetworkEndpoints.ps1](Scripts/Test-NetworkEndpoints.ps1)--> | Test network endpoints and TCP ports from CSV input. |
+| Get-WorkstationHealth.ps1 <!-- [Get-WorkstationHealth.ps1](Scripts/Get-WorkstationHealth.ps1)--> | Combine selected workstation health indicators. |
+| Get-ADAccountReport.ps1 <!-- [Get-ADAccountReport.ps1](Scripts/Get-ADAccountReport.ps1)--> | Report AD account status and inactivity. |
+| New-ADUsersFromCSV.ps1 <!-- [New-ADUsersFromCSV.ps1](Scripts/New-ADUsersFromCSV.ps1)--> | Provision test AD users from validated CSV input. |
+| Get-RemoteComputerInventory.ps1 <!-- [Get-RemoteComputerInventory.ps1](Scripts/Get-RemoteComputerInventory.ps1)--> | Collect inventory from multiple remote computers. |
 
 ## 9. Supporting Files
 
@@ -223,9 +223,9 @@ Reusable scripts will be developed and tested in the lab.
 
 ## 10. Development Roadmap
 
-- [ ] Phase 1: Environment, objects, pipelines, Windows administration and event logs.
-- [ ] Phase 2: Networking, file system, registry, CIM and reporting.
-- [ ] Phase 3: Active Directory and remote administration.
+- [x] Phase 1: Environment, objects, pipelines, Windows administration and event logs.
+- [x] Phase 2: Networking, file system, registry, CIM and reporting.
+- [x] Phase 3: Active Directory and remote administration.
 - [ ] Phase 4: Intermediate scripting, reusable scripts and practical support scenarios.
 
 ## 11. Related Projects
