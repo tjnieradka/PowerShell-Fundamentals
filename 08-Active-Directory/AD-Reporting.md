@@ -1,7 +1,5 @@
 # AD Reporting
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Produce reusable directory inventory reports.
@@ -71,7 +69,7 @@ Special-purpose computer accounts: The AZUREADSSOACC computer account is created
 
 ## 6. Practical Considerations
 
-Ensure C:\PSLab exists. Export-Csv overwrites the named reports if they already exist. In larger domains use a verified SearchBase to restrict collection. Do not publish raw reports containing real identities; review screenshots and use synthetic lab data only. Never pipe Format-Table into Export-Csv.
+`Export-Csv` overwrites the named reports if they already exist. In larger domains use a verified SearchBase to restrict collection. Reminder: do not publish raw reports containing real identities. Never pipe `Format-Table` into `Export-Csv`.
 
 ## 7. Key Takeaways
 
