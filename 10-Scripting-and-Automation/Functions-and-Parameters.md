@@ -1,7 +1,5 @@
 # Functions and Parameters
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Functions encapsulate reusable operations. Advanced functions support parameter binding and common parameters.
@@ -55,7 +53,6 @@ Get-LabServiceStatus -Name Spooler | Select-Object Name, Status
 
  ![Inspect the function](../Images/10-Scripting-and-Automation/05-02-Inspect-The-Function.png)
 
-**Independent practice:** Optionally save only the function definition in a new .ps1 file and dot-source it using `. C:\PSLab\Get-LabServiceStatus.ps1` if that is its actual path. Test both service names.
 
 ## 5. Command Anatomy
 
@@ -67,7 +64,7 @@ Get-LabServiceStatus -Name Spooler | Select-Object Name, Status
 
 ## 6. Practical Considerations
 
-Keep objects on the success stream rather than formatting them inside the function. Functions defined interactively last for the session. Dot-source only reviewed scripts. Review screenshots before publishing.
+Keep objects on the success stream rather than formatting them inside the function. Functions defined interactively last for the session. 
 
 ## 7. Key Takeaways
 
