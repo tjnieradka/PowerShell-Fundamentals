@@ -1,7 +1,5 @@
 # RSAT and AD Module
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Verify administrative tools and discover the domain.
@@ -79,8 +77,7 @@ Run the capability query elevated. If RSAT is missing, optionally install it on 
 ```powershell
 Add-WindowsCapability -Online -Name 'Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0'
 ```
-
-If installation is unavailable, run AD queries on the lab DC with its existing module. Do not modify firewall or domain configuration merely to complete this exercise.
+Do not modify firewall or domain configuration just to complete this exercise.
 
 ## 7. Key Takeaways
 
