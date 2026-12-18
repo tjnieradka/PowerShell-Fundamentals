@@ -1,7 +1,5 @@
 # Text Log Analysis
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Search the WindowsUpdate.log generated in section 03 without manually scrolling through the entire file.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; use 64-bit Windows PowerShell 5.1 from `C:\PSLab`. Use an elev
 
 ## 2. Key Concepts
 
-Text logs contain lines rather than structured event objects. Select-String returns MatchInfo objects with properties such as LineNumber, Line and Path. Keyword matches are clues, not confirmed failures.
+Text logs contain lines rather than structured event objects. `Select-String` returns MatchInfo objects with properties such as LineNumber, Line and Path. Keyword matches are clues, not confirmed failures.
 
 ## 3. Common Commands
 
@@ -69,7 +67,7 @@ Select-String -LiteralPath $log -Pattern 'failed' -SimpleMatch -Context 2,2 |
 
 ## 6. Practical Considerations
 
-If the file is missing, run `Get-WindowsUpdateLog -LogPath C:\PSLab\WindowsUpdate.log` as in section 03. The file is a snapshot; Get-Content -Wait is more useful for actively appended logs. Do not publish the full log. Review screenshots for identifiers and internal URLs.
+If the file is missing, run `Get-WindowsUpdateLog -LogPath C:\PSLab\WindowsUpdate.log` as in section 03. The file is a snapshot; `Get-Content -Wait` is more useful for actively appended logs.
 
 ## 7. Key Takeaways
 
