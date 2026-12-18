@@ -1,7 +1,5 @@
 # File Permissions
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect NTFS permissions to investigate access denied issues and review access assignments.
@@ -60,11 +58,11 @@ icacls.exe C:\PSLab
 
 ## 6. Practical Considerations
 
-Use read-only inspection. Effective access also depends on group membership, deny rules, token and, for SMB access, share permissions. Do not infer effective access from a single ACE. Review account names before publishing.
+Read-only inspection used in these exercises. Effective access also depends on group membership, deny rules, token and, for SMB access, share permissions. Reminder: do not infer effective access from a single ACE. 
 
 ## 7. Key Takeaways
 
-Distinguish ownership, inheritance and access rules; avoid changing ACLs merely for screenshots.
+Distinguish ownership, inheritance and access rules.
 
 ## 8. References
 
