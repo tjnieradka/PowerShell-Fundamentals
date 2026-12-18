@@ -1,7 +1,5 @@
 # Interactive Output
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Explore service inventory interactively before exporting or taking administrative action.
@@ -32,8 +30,6 @@ Get-Service | Select-Object Name, DisplayName, Status |
 
 **Output interpretation:** A graphical grid opens. Filter for Running services or a service name, then sort a column. Close the grid before proceeding.
 
-
-
 ![Explore Service Inventory](../Images/11-Reporting-and-Data-Export/04-01-Explore-Service-Inventory.png)
 
 ### 4.2 Return Selected Objects
@@ -60,8 +56,6 @@ Get-Service | Sort-Object Status, Name | Format-Table Name, Status -AutoSize
 
 ![Use Console Alternative](../Images/11-Reporting-and-Data-Export/04-03-Use-Console-Alternative.png)
 
-**Independent practice:** Select two services in the grid and inspect $selected. If desired, export the selected objects to CSV without passing them through Format-Table.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -74,12 +68,12 @@ Get-Service | Sort-Object Status, Name | Format-Table Name, Status -AutoSize
 
 ## 6. Practical Considerations
 
-Run Out-GridView locally in a supported graphical Windows session, not a headless or noninteractive remote session. If unavailable, use the console alternative. Keep original objects for export; Format-Table produces formatting records. Selection alone does not modify services.
+Run `Out-GridView` locally in a supported graphical Windows session, not a headless or noninteractive remote session. If unavailable, use the console alternative. Keep original objects for export; `Format-Table` produces formatting records. Selection alone does not modify services.
 
 ## 7. Key Takeaways
 
-- Out-GridView supports interactive exploration and selection.
-- Format-Table is for display only.
+- `Out-GridView` supports interactive exploration and selection.
+- `Format-Table` is for display only.
 
 ## 8. References
 
