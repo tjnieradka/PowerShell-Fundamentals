@@ -1,7 +1,5 @@
 # Variables and Data Types
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Variables store values and objects. PowerShell infers types unless a type constraint is supplied.
@@ -51,8 +49,6 @@ $enabled.GetType().FullName
 
 ![Expand strings](../Images/10-Scripting-and-Automation/01-02-Expand-Strings.png)
 
-**Independent practice:** Create variables for a computer name and disk threshold; inspect their types.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -63,7 +59,7 @@ $enabled.GetType().FullName
 
 ## 6. Practical Considerations
 
-Type constraints can reject incompatible values. A computer name stored in a variable does not initiate a connection. Review screenshots before publishing.
+Type constraints can reject incompatible values. A computer name stored in a variable does not initiate a connection.
 
 ## 7. Key Takeaways
 
