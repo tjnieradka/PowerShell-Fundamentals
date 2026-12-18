@@ -1,6 +1,4 @@
-# One to Many Administration
-
-> Status: Draft — lab exercises pending verification.
+# One-to-Many Administration
 
 ## 1. Overview
 
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; 64-bit Windows PowerShell 5.1 from `C:\PSLab`. Remote target: 
 
 ## 2. Key Concepts
 
-Invoke-Command can target an array of computers. Remote results are generally deserialized objects; properties remain useful but original methods may be unavailable. PSComputerName identifies the source. The using scope passes local values into a remote script block.
+`Invoke-Command` can target an array of computers. Remote results are generally deserialized objects; properties remain useful but original methods may be unavailable. PSComputerName identifies the source. The using scope passes local values into a remote script block.
 
 ## 3. Common Commands
 
@@ -52,8 +50,6 @@ Invoke-Command -ComputerName $computers -ScriptBlock {
 
 **Output interpretation:** The WinRM service status is returned from each reachable target. $using:service supplies the local service name. ThrottleLimit 2 allows up to two concurrent connections, not two total targets.
 
-
-
 ![Pass a local variable to remote commands](../Images/09-Remote-Administration/03-02-Remote-Service-Status.png)
 
 ## 5. Command Anatomy
@@ -68,7 +64,7 @@ Invoke-Command -ComputerName $computers -ScriptBlock {
 
 ## 6. Practical Considerations
 
-If DC remoting is unavailable, use only VANEC1-W2022 and document the limitation. Do not enable remoting on the DC just to obtain a second row. Keep operations read-only and review errors as well as successful results.
+Keep operations read-only and review errors as well as successful results.
 
 ## 7. Key Takeaways
 
