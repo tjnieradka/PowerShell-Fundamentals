@@ -1,7 +1,5 @@
 # PowerShell Logging
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Record administrative activity and produce a simple timestamped diagnostic log.
@@ -74,7 +72,7 @@ Get-WinEvent -LogName 'Microsoft-Windows-PowerShell/Operational' -MaxEvents 10 |
 
 ## 6. Practical Considerations
 
-Transcripts may contain usernames, machine names, commands and secrets. Review before publishing; redact or crop screenshots. Do not enable logging policies or change the registry in this exercise. These examples create or append only lab files; they do not restart services.
+Reminder: transcripts may contain usernames, machine names, commands and secrets. Review before publishing; redact or crop screenshots. Do not enable logging policies or change the registry in this exercise. These examples create or append only lab files; they do not restart services.
 
 ## 7. Key Takeaways
 
