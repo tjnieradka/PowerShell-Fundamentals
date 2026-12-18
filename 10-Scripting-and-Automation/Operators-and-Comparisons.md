@@ -1,7 +1,5 @@
 # Operators and Comparisons
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 PowerShell uses named comparison operators rather than symbols such as > for numeric comparisons.
@@ -60,8 +58,6 @@ $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"
 
 ![Calculate disk percentage](../Images/10-Scripting-and-Automation/03-03-Calculate-Disk-Percentage.png)
 
-**Independent practice:** Filter running services and calculate the free percentage of C:.
-
 ## 5. Command Anatomy
 
 | Component | Purpose |
@@ -72,7 +68,7 @@ $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"
 
 ## 6. Practical Considerations
 
-Check that the disk exists and Size is nonzero before division. Wildcards are not regular expressions. Review screenshots before publishing.
+Check that the disk exists and Size is nonzero before division. Wildcards are not regular expressions. 
 
 ## 7. Key Takeaways
 
