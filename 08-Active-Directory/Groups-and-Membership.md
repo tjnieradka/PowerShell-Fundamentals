@@ -1,7 +1,5 @@
 # Groups and Membership
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Inspect access assignments and nested groups.
@@ -58,7 +56,7 @@ Get-ADPrincipalGroupMembership -Identity johnsmith |
 
 ## 6. Practical Considerations
 
-Use existing lab groups only. Do not add users to Domain Admins. If johnsmith is unavailable, substitute a known lab user. Review privileged account names before publishing.
+Use existing lab groups only. Do not add users to Domain Admins. 
 
 ## 7. Key Takeaways
 
