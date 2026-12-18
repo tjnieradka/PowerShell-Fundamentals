@@ -1,7 +1,5 @@
 # Discovering CIM Classes
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Discover relevant management classes and retrieve only useful records.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; use 64-bit Windows PowerShell 5.1 from `C:\PSLab`.
 
 ## 2. Key Concepts
 
-Class names often start with Win32_. WQL (WMI Query Language) resembles SQL but queries management data, not a relational database. -Filter accepts a WQL WHERE expression without the WHERE keyword. -Query accepts a complete WQL query. Filtering at the provider reduces returned data.
+Class names often start with Win32_. WQL (WMI Query Language) resembles SQL but queries management data, not a relational database. `-Filter` accepts a WQL WHERE expression without the WHERE keyword. `-Query` accepts a complete WQL query. Filtering at the provider reduces returned data.
 
 ## 3. Common Commands
 
