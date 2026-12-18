@@ -1,7 +1,5 @@
 # Network Configuration
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Collect a workstation network baseline before investigating connectivity.
