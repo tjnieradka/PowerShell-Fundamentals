@@ -1,7 +1,5 @@
 # Error Handling
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Try/catch handles terminating errors. Many cmdlets produce nonterminating errors unless ErrorAction Stop is specified.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; 64-bit Windows PowerShell 5.1 from `C:\PSLab` (if available). 
 
 ## 2. Key Concepts
 
-Try/catch handles terminating errors. ErrorAction Stop promotes nonterminating cmdlet errors to terminating errors for that invocation. Finally runs when control leaves the try/catch construct in normal execution.
+`Try`/`catch` handles terminating errors. `ErrorAction Stop` promotes nonterminating cmdlet errors to terminating errors for that invocation. `Finally` runs when control leaves the `try`/`catch` construct in normal execution.
 
 ## 3. Common Syntax and Commands
 
@@ -68,11 +66,11 @@ foreach ($name in "WinRM", "NonexistentLabService", "Spooler") {
 
 ## 6. Practical Considerations
 
-Do not silently suppress unexpected errors. A handled error is not evidence that the underlying operation succeeded. Review screenshots before publishing.
+Do not silently suppress unexpected errors. A handled error is not evidence that the underlying operation succeeded.
 
 ## 7. Key Takeaways
 
-Try/catch handles terminating errors. ErrorAction Stop promotes nonterminating cmdlet errors to terminating errors for that invocation. Finally runs when control leaves the try/catch construct in normal execution.
+`Try`/`catch` handles terminating errors. `ErrorAction Stop` promotes nonterminating cmdlet errors to terminating errors for that invocation. `Finally` runs when control leaves the `try`/`catch` construct in normal execution.
 
 ## 8. References
 
