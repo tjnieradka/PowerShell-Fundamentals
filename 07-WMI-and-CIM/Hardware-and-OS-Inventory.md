@@ -1,7 +1,5 @@
 # Hardware and OS Inventory
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Collect useful hardware and OS information for support and asset inventory.
@@ -71,7 +69,7 @@ $os = Get-CimInstance Win32_OperatingSystem
 
 ## 6. Practical Considerations
 
-Read-only queries. Avoid publishing serial numbers, UUIDs or product identifiers. Do not use Win32_Product for software inventory.
+Read-only queries. Reminder: avoid publishing serial numbers, UUIDs or product identifiers. Do not use Win32_Product for software inventory.
 
 ## 7. Key Takeaways
 
