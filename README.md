@@ -232,10 +232,11 @@ Reusable scripts will be developed and tested in the lab.
 
 Related hands-on projects are available through the [GitHub repository portfolio](https://github.com/tjnieradka?tab=repositories), including:
 
-- AD–Entra Hybrid Identity Lab
-- Windows 11 Client Troubleshooting
-- Network Troubleshooting Foundations
-- SQL Computer Inventory and Power BI Computer Inventory Dashboard
+- [AD–Entra Hybrid Identity Lab](https://github.com/tjnieradka/AD-Entra-Lab)
+- [Windows 11 Client Troubleshooting](https://github.com/tjnieradka/AD-Entra-Lab/blob/main/docs/16-Windows-Client-Troubleshooting.md)
+- [Network Troubleshooting Foundations](https://github.com/tjnieradka/Network-Troubleshooting-Foundations)
+- [SQL Computer Inventory](https://github.com/tjnieradka/SQL-Computer-Inventory)
+- [Power BI Computer Inventory Dashboard](https://github.com/tjnieradka/PowerBI-Computer-Inventory)
 - [Docker Fundamentals](https://github.com/tjnieradka/Docker-Fundamentals)
 
 ## 12. References and Lab Safety
