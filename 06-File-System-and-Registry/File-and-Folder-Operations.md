@@ -1,7 +1,5 @@
 # File and Folder Operations
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Practise routine file handling and finding diagnostic files.
@@ -10,7 +8,7 @@ Lab: VANCL01-W11; use 64-bit Windows PowerShell 5.1 from `C:\PSLab`.
 
 ## 2. Key Concepts
 
-File and directory objects expose properties such as Name, Length and LastWriteTime. -Path supports wildcards; -LiteralPath treats the path exactly as written.
+File and directory objects expose properties such as Name, Length and LastWriteTime. `-Path` supports wildcards; `-LiteralPath` treats the path exactly as written.
 
 ## 3. Common Commands
 
@@ -64,7 +62,7 @@ Remove-Item -LiteralPath "$work\archive.log" -WhatIf
 
 ## 6. Practical Considerations
 
-Do not remove files outside the practice directory. Avoid broad recursive deletion and unnecessary -Force. The exercise leaves the sample files intact.
+Avoid broad recursive deletion and unnecessary `-Force`. The exercise leaves the sample files intact.
 
 ## 7. Key Takeaways
 
