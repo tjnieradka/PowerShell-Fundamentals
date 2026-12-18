@@ -1,7 +1,5 @@
 # Registry Queries
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Read Windows configuration for support and inventory without changing registry settings.
