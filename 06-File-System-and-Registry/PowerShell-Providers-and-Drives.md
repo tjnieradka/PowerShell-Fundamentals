@@ -1,7 +1,5 @@
 # PowerShell Providers and Drives
 
-> Status: Draft — lab exercises pending verification.
-
 ## 1. Overview
 
 Understand how PowerShell exposes different data stores through a consistent set of commands.
@@ -58,7 +56,7 @@ Set-Location C:\PSLab
 
 ## 6. Practical Considerations
 
-Provider capabilities differ; not every cmdlet or parameter works with every provider. Avoid publishing environment variable values.
+Provider capabilities differ; not every cmdlet or parameter works with every provider.
 
 ## 7. Key Takeaways
 
